@@ -32,7 +32,7 @@ def merge_data():
         how='left'
     )
     
-    merged_df.to_csv('outputs/all_people.csv', index=False, quoting=1)
+    merged_df.to_csv('outputs/all_people.csv', index=False, quoting=2)
     
     print(f"Merged {len(merged_df)} people records with arms data to outputs/all_people.csv")
     print(f"People with arms: {merged_df['DeviceImageURL'].notna().sum()}")
