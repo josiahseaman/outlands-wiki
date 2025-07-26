@@ -14,7 +14,7 @@ def create_person_files():
     
     # Read the CSV file using pandas
     df = pd.read_csv('outputs/all_people.csv')
-    df = df.head(20)
+    # df = df.head(20)
     
     # Process each person
     for _, row in df.iterrows():
