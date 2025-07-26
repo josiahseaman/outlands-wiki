@@ -89,3 +89,40 @@ if person_data:
 - Some individuals may have multiple devices (badge vs. device)
 - Handle special characters in names for file paths
 - Respect website's robots.txt and rate limiting
+
+# Persona Categories: Time and Location
+e.g. "9th Century Frank"  
+These could be scraped from https://heraldry.sca.org/loar/ but I prefer to wait and see if there's
+a database of entries.
+
+Pulling a list of examples from East Kingdom Categories would allow us to guess at language from pieces of words:
+https://wiki.eastkingdom.org/wiki/Template_talk:Populace
+
+
+# The Plan
+**Phase 1:**
+- Read in 10 people from `outputs/sample_people.csv`
+- For each person, create a copy of inputs/minimal_template.txt whose filename is {NAME} and fill in variables:
+  - NAME
+  - PERSON_ID = PersonID
+  - HERALDRY_IMAGE_URL = DeviceImageURL
+  - HERALDRY_ALT_TEXT = ""
+  - AWARDS = ""
+
+**Phase 2:**
+- Parse inputs/long_form_awards.html
+- Filter to Peerages
+- Populate Peerages in AWARDS variables, regenerate pages
+- Regalis makes peerage wiki template with images from East Kingdom
+
+# Push to Github
+
+  1. Add the remote:
+  git remote add origin https://github.com/josiahseaman/outlands-wiki.git
+  2. Push to create the repo:
+  git push -u origin main
+
+  If you get authentication errors, you may need to:
+  - Use gh auth login (if you have GitHub CLI)
+  - Or use SSH: git remote set-url origin git@github.com:josiahseaman/outlands-wiki.git
+  - Or use a personal access token in the URL
