@@ -1,4 +1,3 @@
-
 # CLAUDE.md
 
 This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.
@@ -33,3 +32,6 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 - Output sorted by PersonID in ascending order
 - CSV format with headers: PersonID, Name, Region
 
+## HTML Parsing Notes
+
+- HTML data may have backslashes \ next to single quotes ' that are displaying. Strip these out in all parsers. They're not necessary.
