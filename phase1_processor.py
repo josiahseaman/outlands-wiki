@@ -4,6 +4,10 @@ import os
 def create_person_files():
     """Read first 10 people from sample_people.csv and create files from minimal_template.txt"""
     
+    # Ensure output directory exists
+    output_dir = 'outputs/personas'
+    os.makedirs(output_dir, exist_ok=True)
+    
     # Read the template
     with open('inputs/minimal_template.txt', 'r', encoding='utf-8') as f:
         template = f.read()
@@ -19,18 +23,21 @@ def create_person_files():
         region = row['Region']
         device_url = row['DeviceImageURL']
         
+        # Extract filename from DeviceImageURL
+        device_filename = os.path.basename(device_url) if device_url else ''
+        
         # Replace variables in template
         content = template.replace('{NAME}', name)
         content = content.replace('{PERSON_ID}', str(person_id))
         content = content.replace('{REGION}', region)
-        content = content.replace('{HERALDRY_IMAGE_URL}', device_url)
+        content = content.replace('{HERALDRY_IMAGE_URL}', device_filename)
         content = content.replace('{HERALDRY_ALT_TEXT}', '')
         content = content.replace('{AWARDS}', '')
         
-        # Create filename from name
-        filename = f"{name}.txt"
+        # Create filename from name in output directory
+        filename = os.path.join(output_dir, f"{name}.txt")
         
-        # Write the file
+        # Write the file (will overwrite if exists)
         with open(filename, 'w', encoding='utf-8') as out_f:
             out_f.write(content)
         

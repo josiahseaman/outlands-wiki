@@ -4,7 +4,7 @@
 |location = {REGION}
 |status =
 |opid = {PERSON_ID}
-|device = {HERALDRY_IMAGE_URL}
+|device = [[File:{HERALDRY_IMAGE_URL}|200px]]
 |devicecaption = {HERALDRY_ALT_TEXT}
 |awards =
 |offices =
