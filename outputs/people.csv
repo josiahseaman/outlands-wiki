@@ -89,7 +89,7 @@ PersonID,Name,Region,GroupID
 1394,Bardolf Gunwaldtsson,al-Barran,3
 10501,Sabiha al-Zarqa al-Karakiyya,al-Barran,3
 2510,Ymanie the Midwife,Caerthe,2
-11408,Adrien de Calais ,Unser Hafen,6
+11408,Adrien de Calais,Unser Hafen,6
 10131,Hawk Rill Hunnybun,Caerthe,2
 2753,Zachariah de Kane,al-Barran,3
 1669,Lore de Lorraine,al-Barran,3
@@ -181,7 +181,7 @@ PersonID,Name,Region,GroupID
 2551,Thorfinn Greybeard,Unser Hafen,6
 1864,Meriel of Tay,Unser Hafen,6
 1512,Briatiz d'Andrade,Caer Galen,7
-10587,Caitlin Angharad FitzHenry ,Unser Hafen,6
+10587,Caitlin Angharad FitzHenry,Unser Hafen,6
 10618,Iheronimus Brückner,Unser Hafen,6
 2595,Tore av Uddevala,al-Barran,3
 1260,Helena Gabrielle the Fortunate,al-Barran,3
@@ -372,7 +372,7 @@ PersonID,Name,Region,GroupID
 10537,Asenath de Winter,Dragonsspine,4
 11708,Mathias MacCooel,al-Barran,3
 10663,Decimus Modius Varro,Drygestan,15
-10747,Staros of Helicon ,al-Barran,3
+10747,Staros of Helicon,al-Barran,3
 11815,Rannvæig ørrarmr Eskilskona,Blackwater Keep,11
 2048,Patroclus Tempestivus,Nahrun Kabirun,20
 810,Donovan the Drummer,Unser Hafen,6
@@ -586,7 +586,7 @@ PersonID,Name,Region,GroupID
 2513,Tempus (of al-Barran),al-Barran,3
 1838,Medb Dúinfeichín,Caerthe,2
 10568,Genevieve de Belleval,Caer Galen,7
-10975,Allesandra Grimani ,Caerthe,2
+10975,Allesandra Grimani,Caerthe,2
 10758,Bran of Lough Derg,Aarquelle,10
 10981,Matilda Beresford,Caer Galen,7
 1425,Johannes Rodenwerper,Caerthe,2
@@ -617,7 +617,7 @@ PersonID,Name,Region,GroupID
 2451,Stephan Sörensen,Caerthe,2
 918,Elise Porteresse d'yaue,al-Barran,3
 10660,Giovanni Prete,Citadel of the Southern Pass,5
-2714,Wolf von der Mühle ,Citadel of the Southern Pass,5
+2714,Wolf von der Mühle,Citadel of the Southern Pass,5
 558,Cera ingen Rónáin,Caer Galen,7
 2260,Rowan O'Harrell,Drygestan,15
 1150,Vicente Ferrer,al-Barran,3
@@ -757,8 +757,8 @@ PersonID,Name,Region,GroupID
 11861,Kristofer hárfagri,Dragonsspine,4
 2370,Sharon of the Roses,Plattefordham,21
 11577,Víga-Astriðr gylðir,Caerthe,2
-11736,Agmundr Thorolfsson ,Unser Hafen,6
-11495,Batu Mongo ,al-Barran,3
+11736,Agmundr Thorolfsson,Unser Hafen,6
+11495,Batu Mongo,al-Barran,3
 11388,Constantine Cortez,al-Barran,3
 10179,Dauid of the Isles,Bryngolau,166
 10814,Isabeau de Bernac,Dragonsspine,4
@@ -1183,7 +1183,7 @@ PersonID,Name,Region,GroupID
 10886,Caitilín inghean Uí Thaidhg,Nahrun Kabirun,20
 2332,Jacobus Locard,Nahrun Kabirun,20
 10958,Ragnarr of Fontaine,Fontaine dans Sable,8
-10876,Corban Maculagh ,Caerthe,2
+10876,Corban Maculagh,Caerthe,2
 11036,Derbail ingen Rónáin,Nahrun Kabirun,20
 10976,Magnus Nikolasson,Nahrun Kabirun,20
 10543,Wolf Silverfang,Fontaine dans Sable,8
@@ -1194,7 +1194,7 @@ PersonID,Name,Region,GroupID
 10665,Joseph Grimm,Fontaine dans Sable,8
 10770,Jörgen Jörgenson,Fontaine dans Sable,8
 1502,Kateryn Blair,Fontaine dans Sable,8
-11091,Redulf Von Kol ,Rio de las Animas,23
+11091,Redulf Von Kol,Rio de las Animas,23
 10898,Zodrick (of Caer Galen),Caer Galen,7
 10957,Garic Guthraidh,al-Barran,3
 11383,Aoife Ruadh inghean Ragnaill ,Citadel of the Southern Pass,5
@@ -1320,7 +1320,7 @@ PersonID,Name,Region,GroupID
 10117,Trent (of Drygestan),Drygestan,15
 11628,Riggon (of al-Barran),al-Barran,3
 11276,Isabeau de Rohan,Caerthe,2
-11447,Julia Alexandria ,Citadel of the Southern Pass,5
+11447,Julia Alexandria,Citadel of the Southern Pass,5
 1853,Meleri Gyfford,Citadel of the Southern Pass,5
 10738,Adela de Renarde,al-Barran,3
 10933,Ilo de Faux,al-Barran,3
@@ -1337,7 +1337,7 @@ PersonID,Name,Region,GroupID
 11412,Hette (of al-Barran),al-Barran,3
 10192,Roana Campbell,Caerthe,2
 11766,Windfred (of Unser Hafen),Unser Hafen,6
-10773,Bridget inghean Sheain ,Caer Galen,7
+10773,Bridget inghean Sheain,Caer Galen,7
 11568,Sigeric bíldr,Caerthe,2
 11480,Astrid (of Unser Hafen),Unser Hafen,6
 11350,Reynard des Roches,Aarquelle,10
@@ -1406,7 +1406,7 @@ PersonID,Name,Region,GroupID
 11252,Hardwin Godricson,al-Barran,3
 838,Dwynwen Llanerchymedd,Windkeep,29
 11662,Kara Snaebjorn,Windkeep,29
-11857,Aífe an tSneachta  ,Caerthe,2
+11857,Aífe an tSneachta,Caerthe,2
 11621,Arndís Knýtir,Caerthe,2
 11940,Jolno Walehtelia,Caerthe,2
 11866,Regalis dei Falchi,Unser Hafen,6
@@ -1447,7 +1447,7 @@ PersonID,Name,Region,GroupID
 11863,Muirenn Liath,Aarquelle,10
 11835,Roland Colby,Unser Hafen,6
 11970,Yngvarr  of Bears Gate,Unser Hafen,6
-11922,Solstice Strigi ,Dragonsspine,4
+11922,Solstice Strigi,Dragonsspine,4
 11859,Solana of al-Barran,al-Barran,3
 11594,Ormrún Hrafnsdóttirr,St. Golias,24
 10802,Bakar Windrider,White Mountain,28
@@ -1663,7 +1663,7 @@ PersonID,Name,Region,GroupID
 10762,Amicia de Braci,Dragonsspine,4
 10826,Keina MacRath,Fontaine dans Sable,8
 10809,Cahan O Suil,Caerthe,2
-11421,Jazlynne Marie Fairday ,Unser Hafen,6
+11421,Jazlynne Marie Fairday,Unser Hafen,6
 10843,Merry O'Shannon,Caerthe,2
 10448,Rhiannin filla Fynn,Unser Hafen,6
 2515,Teresa of al-Barran,al-Barran,3
@@ -1728,7 +1728,7 @@ PersonID,Name,Region,GroupID
 11527,Morgan Kynith,Caerthe,2
 11605,Lorrena (of Nahrun Kabirun),Nahrun Kabirun,20
 10948,Isabella Maria Francesco,Dragonsspine,4
-11638,Kezran Wynthyria	,Unser Hafen,6
+11638,Kezran Wynthyria,Unser Hafen,6
 11501,Lohengrin Heier,Unser Hafen,6
 916,Elisava of Arkhangel'sk,Caer Galen,7
 11752,Khaliu Cessilus,Caerthe,2
@@ -2244,7 +2244,7 @@ PersonID,Name,Region,GroupID
 11099,Cathal Oken,Nahrun Kabirun,20
 11874,Alina Grace,Fontaine dans Sable,8
 557,Ceallach of Chiviot,Citadel of the Southern Pass,5
-11367,Mariah of Kilarney ,Citadel of the Southern Pass,5
+11367,Mariah of Kilarney,Citadel of the Southern Pass,5
 11117,Genevieve of Drygestan,Drygestan,15
 11241,Alyssa of Plattefordham,Plattefordham,21
 10991,Olek Juste,Rio de las Animas,23
@@ -2270,7 +2270,7 @@ PersonID,Name,Region,GroupID
 11250,Faye (of al-Barran),al-Barran,3
 11477,Kalala bint Yahuda,Dragonsspine,4
 11258,Kata (of Fontaine),Fontaine dans Sable,8
-11263,Kalala bint Judah ,Dragonsspine,4
+11263,Kalala bint Judah,Dragonsspine,4
 11289,Batlyn Teazle,Caer Galen,7
 11220,Robert the Bone Setter,Caer Galen,7
 11257,Dagun of Rio de las Animas,Rio de las Animas,23
@@ -2296,7 +2296,7 @@ PersonID,Name,Region,GroupID
 11353,Zana Winddancer,Citadel of the Southern Pass,5
 11255,Kellen of the Red Dagger Inn,Dragonsspine,4
 10907,Malina of Mousehole,Dragonsspine,4
-11392,Syla Marston ,Plattefordham,21
+11392,Syla Marston,Plattefordham,21
 11378,Curren Leonart,Blackwater Keep,11
 11376,Dagrun Bjornsdottir,Blackwater Keep,11
 11379,Domari Grimsson,Blackwater Keep,11
@@ -2319,12 +2319,12 @@ PersonID,Name,Region,GroupID
 11487,Aleyn Mychel De Vere,Drygestan,15
 11486,Clariandra Goodale,Drygestan,15
 11506,Tyler Farquhar,Caerthe,2
-11511,Gwenllion de Broceliade ,al-Barran,3
-11561,Seruda bint Mihail ,al-Barran,3
+11511,Gwenllion de Broceliade,al-Barran,3
+11561,Seruda bint Mihail,al-Barran,3
 11531,David Grimslet,Dragonsspine,4
 11535,Mathow Movat,Caer Galen,7
 11530,Corin Fyrdian,Citadel of the Southern Pass,5
-11597,Katerina (of Plattefordham) ,Plattefordham,21
+11597,Katerina (of Plattefordham),Plattefordham,21
 11507,Sorcha (of Nahrun),Nahrun Kabirun,20
 11585,Diletto (of Dragonsspine),Dragonsspine,4
 11454,Daniel (of the Citadel of the Southern Pass),Citadel of the Southern Pass,5
@@ -2382,7 +2382,7 @@ PersonID,Name,Region,GroupID
 11776,Hroerekr inn Eldri,Dragonsspine,4
 11805,Thomas (of Blackwater Keep),Blackwater Keep,11
 11808,Alrekr Stefansson,Aarquelle,10
-11497,Astrid Vigdisdottir ,Unser Hafen,6
+11497,Astrid Vigdisdottir,Unser Hafen,6
 11822,Fjallgeirr inn orvi,Unser Hafen,6
 11791,Andzrej Baczeski,al-Barran,3
 11823,David MacNeil,al-Barran,3
@@ -2417,7 +2417,7 @@ PersonID,Name,Region,GroupID
 11977,Melody (of Caer Galen),Caer Galen,7
 12011,Alexis (of Dragonsspine),Dragonsspine,4
 11992,Creag mac Ruiseart,Caerthe,2
-11991,Eilífr Breiðskeggr ,Unser Hafen,6
+11991,Eilífr Breiðskeggr,Unser Hafen,6
 11896,Phaedra Wolfmeier,Windkeep,29
 12002,Mearcstapa (of Caerthe),Caerthe,2
 11889,Arcadio (of the Citadel),Citadel of the Southern Pass,5
@@ -2442,7 +2442,7 @@ PersonID,Name,Region,GroupID
 12052,Laurel (of Unser Hafen),Unser Hafen,6
 12038,Robin Eclipse,Dragonsspine,4
 12062,Roisin O'Ceallaigh,Rio de las Animas,23
-12060,Alfifa Ormrúnsdottir ,St. Golias,24
+12060,Alfifa Ormrúnsdottir,St. Golias,24
 12059,Rosanov Solov'ev,St. Golias,24
 12063,John of Prussia,White Mountain,28
 12013,Gilbertus de Messina,Unser Hafen,6
@@ -2714,7 +2714,7 @@ PersonID,Name,Region,GroupID
 11967,Levi of Aarquelle,Aarquelle,10
 11968,Savannah of Aarquelle,Aarquelle,10
 11969,Thorvald Bjarg,Aarquelle,10
-11976,Cassandriel dei Falchi ,Unser Hafen,6
+11976,Cassandriel dei Falchi,Unser Hafen,6
 11981,Bardkin (of Caer Galen),Caer Galen,7
 11983,Joaquin de Andrade y Montague,Citadel of the Southern Pass,5
 12061,Marceline de la Rue du Crobeau,Caer Galen,7
@@ -2725,9 +2725,9 @@ PersonID,Name,Region,GroupID
 11995,Cole (of Nahrun Kabirun),Nahrun Kabirun,20
 11996,Ruth (of the Citadel),Citadel of the Southern Pass,5
 12016,Rosilyn (of Caer Galen),Caer Galen,7
-12012,Helena Antol ,Aarquelle,10
+12012,Helena Antol,Aarquelle,10
 12026,Barb of the Shriners Hall,al-Barran,3
-12044,Kylie (of Aarquelle) ,Aarquelle,10
+12044,Kylie (of Aarquelle),Aarquelle,10
 12037,Tomasa,Dragonsspine,4
 12067,Bailey (of Caer Galen),Caer Galen,7
 12070,Holland Mane,Dragonsspine,4
