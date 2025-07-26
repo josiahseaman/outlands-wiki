@@ -10,11 +10,13 @@ This document provides instructions for Claude to automatically scrape heraldry 
 ## Process Steps
 
 ### 1. Parse people.csv
+
 ```python
 import csv
 
+
 def get_person_data(person_id):
-    with open('people.csv', 'r') as file:
+    with open('outputs/people.csv', 'r') as file:
         reader = csv.DictReader(file)
         for row in reader:
             if row['PersonID'] == str(person_id):

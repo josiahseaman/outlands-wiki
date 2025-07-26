@@ -1,8 +1,8 @@
 import pandas as pd
 
 def merge_people_groups():
-    groups_df = pd.read_csv('groups.csv')
-    people_df = pd.read_csv('people.csv')
+    groups_df = pd.read_csv('outputs/groups.csv')
+    people_df = pd.read_csv('outputs/people.csv')
     
     merged_df = people_df.merge(
         groups_df[['GroupID', 'Name']], 
