@@ -32,5 +32,5 @@ Describe your persona and persona history (as much as you wish). Consider the na
 == In Case of Court ==
 How you would like to be notified in case of court. Also list any other details that would be important for Heralds or Scribes to know, such as your persona's gender identity, or other individuals that should be contacted for details if you prefer to be surprised.
 
-== In Case of Court ==
+== Awards ==
 {Awards}
