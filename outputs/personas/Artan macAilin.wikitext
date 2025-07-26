@@ -3,15 +3,18 @@
 |photocaption = Add a Photo
 |location = al-Barran
 |status =
-|opid = 10756
-|device = 
+|opid = 287
+|device = [[File:ArtanmacAilin-Device-Color-1998-11-287-133.png|200px]]
 |devicecaption = 
 |awards =
 |offices =
 }}
 
+[[Category:Populace Not Filled]]
+[[Category:Persona]]
+
 == Introduction ==
-Amy (of al-Barran) has not yet filled out this page.
+Artan macAilin has not yet filled out this page.
 SCA Biography. Selected Awards.
 Your Populace Member page is yours to customize as you'd like.
 

@@ -1,17 +1,20 @@
 {{Populace
 |photo = [[File:Photo needed.jpg|200px]]
 |photocaption = Add a Photo
-|location = Caer Galen
+|location = Caerthe
 |status =
-|opid = 617
-|device = [[File:ChristopherofHoghton.gif|200px]]
+|opid = 10878
+|device = [[File:PatrickMichaelGordonne-Device-Color-1989-12-10878-2780.png|200px]]
 |devicecaption = 
 |awards =
 |offices =
 }}
 
+[[Category:Populace Not Filled]]
+[[Category:Persona]]
+
 == Introduction ==
-Christopher of Hoghton has not yet filled out this page.
+Patrick Michael Gordonne has not yet filled out this page.
 SCA Biography. Selected Awards.
 Your Populace Member page is yours to customize as you'd like.
 

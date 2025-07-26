@@ -12,7 +12,7 @@ def create_person_files():
     with open('inputs/minimal_template.txt', 'r', encoding='utf-8') as f:
         template = f.read()
     
-    # Read the CSV file using pandas and take first 10 people
+    # Read the CSV file using pandas
     df = pd.read_csv('outputs/all_people.csv')
     df = df.head(20)
     
@@ -39,7 +39,7 @@ def create_person_files():
         content = content.replace('{AWARDS}', '')
         
         # Create filename from name in output directory
-        filename = os.path.join(output_dir, f"{name}.txt")
+        filename = os.path.join(output_dir, f"{name}.wikitext")
         
         # Write the file (will overwrite if exists)
         with open(filename, 'w', encoding='utf-8') as out_f:

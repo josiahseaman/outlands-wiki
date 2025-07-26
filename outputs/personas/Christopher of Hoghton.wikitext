@@ -1,17 +1,20 @@
 {{Populace
 |photo = [[File:Photo needed.jpg|200px]]
 |photocaption = Add a Photo
-|location = al-Barran
+|location = Caer Galen
 |status =
-|opid = 2401
-|device = [[File:SimonMontgumery-Device-Color-2003-08-2401-1143.png|200px]]
+|opid = 617
+|device = [[File:ChristopherofHoghton.gif|200px]]
 |devicecaption = 
 |awards =
 |offices =
 }}
 
+[[Category:Populace Not Filled]]
+[[Category:Persona]]
+
 == Introduction ==
-Simon Montgumery has not yet filled out this page.
+Christopher of Hoghton has not yet filled out this page.
 SCA Biography. Selected Awards.
 Your Populace Member page is yours to customize as you'd like.
 

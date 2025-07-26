@@ -1,17 +1,20 @@
 {{Populace
 |photo = [[File:Photo needed.jpg|200px]]
 |photocaption = Add a Photo
-|location = al-Barran
+|location = Drygestan
 |status =
-|opid = 287
-|device = [[File:ArtanmacAilin-Device-Color-1998-11-287-133.png|200px]]
+|opid = 373
+|device = [[File:BerengariadeChinon.gif|200px]]
 |devicecaption = 
 |awards =
 |offices =
 }}
 
+[[Category:Populace Not Filled]]
+[[Category:Persona]]
+
 == Introduction ==
-Artan macAilin has not yet filled out this page.
+Berengaria de Chinon has not yet filled out this page.
 SCA Biography. Selected Awards.
 Your Populace Member page is yours to customize as you'd like.
 

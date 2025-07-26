@@ -1,17 +1,20 @@
 {{Populace
 |photo = [[File:Photo needed.jpg|200px]]
 |photocaption = Add a Photo
-|location = Caerthe
+|location = al-Barran
 |status =
-|opid = 10558
-|device = [[File:Halvar-Half-hand.gif|200px]]
+|opid = 1620
+|device = [[File:leahkasmiraofnatterhelm.gif|200px]]
 |devicecaption = 
 |awards =
 |offices =
 }}
 
+[[Category:Populace Not Filled]]
+[[Category:Persona]]
+
 == Introduction ==
-Halvar Half-Hand has not yet filled out this page.
+Leah Kasmira of Natterhelm has not yet filled out this page.
 SCA Biography. Selected Awards.
 Your Populace Member page is yours to customize as you'd like.
 

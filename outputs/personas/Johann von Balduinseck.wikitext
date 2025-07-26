@@ -1,17 +1,20 @@
 {{Populace
 |photo = [[File:Photo needed.jpg|200px]]
 |photocaption = Add a Photo
-|location = Dragonsspine
+|location = al-Barran
 |status =
-|opid = 112
-|device = [[File:AlbertvonDreckenveldt-Device-Color-1974-01-112-53.png|200px]]
+|opid = 1420
+|device = [[File:johannvonbalduinseck.gif|200px]]
 |devicecaption = 
 |awards =
 |offices =
 }}
 
+[[Category:Populace Not Filled]]
+[[Category:Persona]]
+
 == Introduction ==
-Albert von Dreckenveldt has not yet filled out this page.
+Johann von Balduinseck has not yet filled out this page.
 SCA Biography. Selected Awards.
 Your Populace Member page is yours to customize as you'd like.
 
