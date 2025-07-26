@@ -14,7 +14,7 @@ def create_person_files():
     
     # Read the CSV file using pandas and take first 10 people
     df = pd.read_csv('outputs/sample_people.csv')
-    df = df.head(10)
+    df = df.head(20)
     
     # Process each person
     for _, row in df.iterrows():
@@ -23,14 +23,18 @@ def create_person_files():
         region = row['Region']
         device_url = row['DeviceImageURL']
         
-        # Extract filename from DeviceImageURL
-        device_filename = os.path.basename(device_url) if device_url else ''
+        # Handle empty/NaN DeviceImageURL
+        if pd.isna(device_url) or device_url == '':
+            device_content = ''
+        else:
+            device_filename = os.path.basename(device_url)
+            device_content = f'[[File:{device_filename}|200px]]'
         
         # Replace variables in template
         content = template.replace('{NAME}', name)
         content = content.replace('{PERSON_ID}', str(person_id))
         content = content.replace('{REGION}', region)
-        content = content.replace('{HERALDRY_IMAGE_URL}', device_filename)
+        content = content.replace('{HERALDRY_IMAGE_URL}', device_content)
         content = content.replace('{HERALDRY_ALT_TEXT}', '')
         content = content.replace('{AWARDS}', '')
         
