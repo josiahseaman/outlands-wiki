@@ -2,7 +2,7 @@ import pandas as pd
 import os
 
 def create_person_files():
-    """Read first 10 people from sample_people.csv and create files from minimal_template.txt"""
+    """Read people from all_people.csv and create files from minimal_template.txt"""
     
     # Ensure output directory exists
     output_dir = 'outputs/personas'
@@ -13,7 +13,7 @@ def create_person_files():
         template = f.read()
     
     # Read the CSV file using pandas and take first 10 people
-    df = pd.read_csv('outputs/sample_people.csv')
+    df = pd.read_csv('outputs/all_people.csv')
     df = df.head(20)
     
     # Process each person
