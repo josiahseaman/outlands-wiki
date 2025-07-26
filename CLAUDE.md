@@ -23,7 +23,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 - **data/**: Directory containing HTML files scraped from wimble.outlandsheralds.org
   - `order_of_precedence.html`: Contains individual records with links to PersonID
   - `local_group.html`: Contains group/region information
-- **db.csv**: Output file containing extracted structured data (PersonID, Name, Region)
+- **people.csv**: Output file containing extracted structured data (PersonID, Name, Region)
 
 ## Data Processing
 

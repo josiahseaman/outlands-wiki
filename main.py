@@ -3,7 +3,7 @@ import sys
 import pandas as pd
 
 
-def parse_html_file(input_file, output_file="db.csv"):
+def parse_html_file(input_file, output_file="people.csv"):
     """Parse HTML file and extract PersonID, Name, Region data to CSV"""
     
     pattern = r'<strong><a href="individual_record\.php\?PersonID=(\d+)">([^<]+)</a></strong>\s*\(([^)]+)\)'
@@ -12,9 +12,7 @@ def parse_html_file(input_file, output_file="db.csv"):
         content = f.read()
     
     matches = re.findall(pattern, content)
-    
     df = pd.DataFrame(matches, columns=['PersonID', 'Name', 'Region'])
-    
     df.to_csv(output_file, index=False)
     
     print(f"Extracted {len(df)} records to {output_file}")

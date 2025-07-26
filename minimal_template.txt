@@ -12,7 +12,7 @@
 
 == Introduction ==
 
-{NAME}. SCA Biography. Selected Awards (the Wiki is not the place to do a full awards list).
+{NAME}. SCA Biography. Selected Awards.
 
 == Persona ==
 Describe your persona and persona history (as much as you wish). Consider the narrative you'd like to share with someone you've just met. If you know it, what time and place does your persona inhabit? What is their status or profession? If you think it is relevant, what is their gender identity?
@@ -31,3 +31,6 @@ Describe your persona and persona history (as much as you wish). Consider the na
 
 == In Case of Court ==
 How you would like to be notified in case of court. Also list any other details that would be important for Heralds or Scribes to know, such as your persona's gender identity, or other individuals that should be contacted for details if you prefer to be surprised.
+
+== In Case of Court ==
+{Awards}
