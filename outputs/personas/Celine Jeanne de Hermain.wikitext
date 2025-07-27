@@ -1,0 +1,40 @@
+{{Populace
+|photo = [[File:Photo needed.jpg|200px]]
+|photocaption = Add a Photo
+|location = al-Barran
+|status =
+|opid = 572
+|device = [[File:CelineJeannedeHermain-Device-Color-1985-07-572-273.png|200px]]
+|devicecaption = 
+|awards =
+|offices =
+}}
+
+[[Category:Populace Not Filled]]
+[[Category:Persona]]
+
+== Introduction ==
+Celine Jeanne de Hermain has not yet filled out this page. <br />
+Your Populace Member page is yours to customize as you'd like: SCA Biography, Selected Awards.
+
+== Persona ==
+Describe your persona and persona history, as much as you wish. Consider the narrative you'd like to share with someone you've just met. If you know it, what time and place does your persona inhabit? What is their status, profession and gender?
+
+== Offices & Positions ==
+*Name of Position, Location, mm/dd/yyyy to mm/dd/yyyy
+
+=== Event Staff ===
+*Name of Position, Name of Event, mm/dd/yyyy
+
+== Projects & Publications ==
+*Name of Project/Publication, Other info, mm/dd/yyyy
+
+== In Case of Court ==
+How you would like to be notified in case of court. Also list any other details that would be important for Heralds or Scribes to know, such as your persona's gender identity, or other individuals that should be contacted for details if you prefer to be surprised.
+
+=== Helping Your Heralds & Scribes ===
+When an individual is selected to receive an award, multiple people will visit the individual's Wiki page to help them plan not only the making of the scroll, but how it is presented.
+
+== Awards ==
+
+
