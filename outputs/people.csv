@@ -1197,7 +1197,7 @@ PersonID,Name,Region,GroupID
 11091,Redulf Von Kol,Rio de las Animas,23
 10898,Zodrick (of Caer Galen),Caer Galen,7
 10957,Garic Guthraidh,al-Barran,3
-11383,Aoife Ruadh inghean Ragnaill ,Citadel of the Southern Pass,5
+11383,Aoife Ruadh inghean Ragnaill,Citadel of the Southern Pass,5
 2164,Rhiannon O’Connemara,al-Barran,3
 11397,Bronne de Man,Fontaine dans Sable,8
 10906,Bree of Caer Galen,Caer Galen,7
@@ -1273,7 +1273,7 @@ PersonID,Name,Region,GroupID
 10748,Cedwyn Chwith,Caerthe,2
 11366,Aveline (of Blackwater Keep),Blackwater Keep,11
 773,Devon Nightshade,Blackwater Keep,11
-11335,"Hróðgeirr inn svarti hj{o,}rtr",Aarquelle,10
+11335,"Hróðgeirr inn svarti hjortr",Aarquelle,10
 10702,Joachim (of Villaleon),Aarquelle,10
 10728,Morgan Robertsdottir,Caerthe,2
 11332,Michaela de Montgomery,Drygestan,15
@@ -1453,7 +1453,7 @@ PersonID,Name,Region,GroupID
 10802,Bakar Windrider,White Mountain,28
 11912,Ulrich von Beck,al-Barran,3
 11817,Adrian Rannvaeigsson,Blackwater Keep,11
-11975,Asleif Valdisardottir:,Unser Hafen,6
+11975,Asleif Valdisardottir,Unser Hafen,6
 12069,Eupraxia (of Unser Hafen),Unser Hafen,6
 1092,Galen fitz Thomas,Unser Hafen,6
 1650,Lilliard Boudicea Devorgvilla,Caerthe,2
@@ -1600,7 +1600,7 @@ PersonID,Name,Region,GroupID
 10250,Aicelina de Navarra,Dragonsspine,4
 10222,Al Ulaghan Chinua,Caerthe,2
 10259,Beatrice Moffat,Fontaine dans Sable,8
-10223,Otama inn gla&#273;i,Caerthe,2
+10223,Otama inn glai,Caerthe,2
 10366,Uly von Gruden,Caerthe,2
 10367,Reto von Kyborg,Caer Galen,7
 10157,Alice of al-Barran,al-Barran,3
@@ -2122,7 +2122,7 @@ PersonID,Name,Region,GroupID
 10036,Atika bint lu'lu al-Qadisi,Caer Galen,7
 10429,Sarai of Darbuka,Unser Hafen,6
 11020,Brigit ingen ui Chillini,Dael Beorht,268
-10434,N&#257;'ilah al-Raqq&#257;&#7779;ah,Dragonsspine,4
+10434,N'ilah al-Raqqah,Dragonsspine,4
 72,Aindrea Mac Parthaláin,al-Barran,3
 10439,Ambrosia Kunrat,Gleann Medónach,17
 10512,Coenbeorn (of Nahrun),Nahrun Kabirun,20
@@ -2748,7 +2748,7 @@ PersonID,Name,Region,GroupID
 368,Benedict Hawkins,Caer Galen,7
 11765,Bernhard Ulrich Vriunt,Caerthe,2
 11554,Bernhart vom Böhmerwald,Rio de las Animas,23
-11759,"Bi{o,}rn mostrarskegg",Unser Hafen,6
+11759,"Biorn mostrarskegg",Unser Hafen,6
 10935,Brandubh Dalrymple,Nahrun Kabirun,20
 423,Brendan McDonald,Windkeep,29
 433,Brian MagUidir,Fontaine dans Sable,8
