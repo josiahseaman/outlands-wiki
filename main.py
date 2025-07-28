@@ -1,50 +1,56 @@
-import re
 import sys
-import pandas as pd
+
+from parse_people import parse_html_file
+from parse_groups import parse_html_file as parse_groups_html
+from merge_data import merge_people_groups
+from merge_arms import merge_data
+from phase1_processor import create_person_files
+from check_personid import clean_arms_data
 
 
-def parse_html_file(input_file, output_file="people.csv"):
-    """Parse HTML file and extract PersonID, Name, Region data to CSV"""
+def main():
+    if len(sys.argv) < 2:
+        print("Usage: python main.py <command> [args...]")
+        print("Available commands:")
+        print("  parse-people <input_file>")
+        print("  parse-groups <input_file>")
+        print("  merge-people-groups")
+        print("  merge-arms")
+        print("  create-personas")
+        print("  check-personid")
+        sys.exit(1)
     
-    pattern = r'<strong><a href="individual_record\.php\?PersonID=(\d+)">([^<]+)</a></strong>\s*\(([^)]+)\)'
+    command = sys.argv[1]
+    args = sys.argv[2:]
     
-    with open(input_file, 'r', encoding='utf-8') as f:
-        content = f.read()
+    if command == "parse-people":
+        if len(args) != 1:
+            print("Usage: python main.py parse-people <input_file>")
+            sys.exit(1)
+        parse_html_file(args[0])
     
-    matches = re.findall(pattern, content)
-    df = pd.DataFrame(matches, columns=['PersonID', 'Name', 'Region'])
-    df.to_csv(output_file, index=False)
+    elif command == "parse-groups":
+        if len(args) != 1:
+            print("Usage: python main.py parse-groups <input_file>")
+            sys.exit(1)
+        parse_groups_html(args[0])
     
-    print(f"Extracted {len(df)} records to {output_file}")
-
-
-def merge_data():
-    """Merge arms_index.csv and people.csv on PersonID, adding DeviceImageURL to people data"""
+    elif command == "merge-people-groups":
+        merge_people_groups()
     
-    arms_df = pd.read_csv('outputs/arms_index.csv')
-    people_df = pd.read_csv('outputs/people.csv')
+    elif command == "merge-arms":
+        merge_data()
     
-    arms_df['DeviceImageURL'] = arms_df['DeviceImageURL'].str.strip(' "')
+    elif command == "create-personas":
+        create_person_files()
     
-    merged_df = people_df.merge(
-        arms_df[['PersonID', 'DeviceImageURL']], 
-        on='PersonID', 
-        how='left'
-    )
+    elif command == "check-personid":
+        clean_arms_data()
     
-    merged_df.to_csv('outputs/all_people.csv', index=False, quoting=2)
-    
-    print(f"Merged {len(merged_df)} people records with arms data to outputs/all_people.csv")
-    print(f"People with arms: {merged_df['DeviceImageURL'].notna().sum()}")
-    print(f"People without arms: {merged_df['DeviceImageURL'].isna().sum()}")
+    else:
+        print(f"Unknown command: {command}")
+        sys.exit(1)
 
 
 if __name__ == '__main__':
-    merge_data()
-
-    # if len(sys.argv) != 2:
-    #     print("Usage: python main.py <input_file>")
-    #     sys.exit(1)
-    #
-    # input_file = sys.argv[1]
-    # parse_html_file(input_file)
+    main()
