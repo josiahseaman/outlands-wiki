@@ -95,7 +95,7 @@ PersonID,Award,Date
 617,Award of Arms,1976-08-01
 617,Old Battered Helm,1974-06-21
 617,Mucking Great Clubbe,1975-09-28
-617,Queen's  Grace of the West [],1976-01-04
+617,Queen's  Grace of the West,1976-01-04
 617,Queen's Grace of Atenveldt [Shaleaya-Malind],1980-12-06
 617,Venerable Guard,1988-02-13
 617,Walker of the Way,1992-05-02
@@ -171,10 +171,10 @@ PersonID,Award,Date
 10878,Sable Comet,1993-06-26
 10878,Sable Comet,1994-12-31
 10878,Sable Comet,2005-11-12
-10878,King's Gauntlet [],2006-01-14
+10878,King's Gauntlet,2006-01-14
 10878,Award of Arms,1988-09-10
 10878,Sable Falcon,1988-10-08
-10878,Queen's Rapier of Ansteorra [],1993-03-13
+10878,Queen's Rapier of Ansteorra,1993-03-13
 10878,Knights of the Sable Garland,1998-05-23
 10878,"Lions of Ansteorra, Defenders of the Dream",2001-07-07
 10878,Augmentation of Arms,2003-07-12
@@ -341,15 +341,15 @@ PersonID,Award,Date
 11840,White Scarf of Ansteorra,2006-05-27
 11840,Star of Merit,2007-05-26
 11840,Sable Thistle,1997-10-18
-11840,Queen's Glove of Ansteorra [],1999-07-10
+11840,Queen's Glove of Ansteorra,1999-07-10
 11840,Baroness of the Court -- Ansteorra,2006-07-08
-11840,Queen's Glove of Ansteorra [],2016-10-15
+11840,Queen's Glove of Ansteorra,2016-10-15
 11840,Oak of the Steppes,2006-08-26
 11840,Award of Arms,1993-07-24
-11840,Queen's Rapier of Ansteorra [],1994-05-28
+11840,Queen's Rapier of Ansteorra,1994-05-28
 11840,Lady of the Rose,2003-07-12
 11840,Golden Star of Ansteorra,2014-04-12
-11840,Queen's Rapier of Ansteorra [],2017-05-13
+11840,Queen's Rapier of Ansteorra,2017-05-13
 11840,Augmentation of Arms,2019-09-21
 11840,Augmentation of Arms,2019-09-21
 11839,Duke -- Ansteorra,2004-07-10
@@ -361,16 +361,16 @@ PersonID,Award,Date
 11839,Iris of Merit,2008-07-12
 11839,Star of Merit,2008-07-12
 11839,Sable Thistle,1998-01-10
-11839,Queen's Glove of Ansteorra [],1998-07-11
+11839,Queen's Glove of Ansteorra,1998-07-11
 11839,Sable Crane,1999-01-09
-11839,Queen's Glove of Ansteorra [],1999-07-10
+11839,Queen's Glove of Ansteorra,1999-07-10
 11839,Baron of the Court -- Ansteorra,2006-07-08
-11839,Queen's Glove of Ansteorra [],2014-04-12
-11839,Queen's Glove of Ansteorra [],2016-10-15
+11839,Queen's Glove of Ansteorra,2014-04-12
+11839,Queen's Glove of Ansteorra,2016-10-15
 11839,Sable Thistle,2018-01-13
 11839,Oak of the Steppes,2006-08-26
 11839,Award of Arms,1992-01-11
-11839,Queen's Rapier of Ansteorra [],1991-08-03
+11839,Queen's Rapier of Ansteorra,1991-08-03
 11839,Sable Falcon,1995-03-04
 11839,Augmentation of Arms,2019-09-21
 11839,Fallen Snow,2023-01-14
@@ -401,7 +401,7 @@ PersonID,Award,Date
 490,Queen's Cypher [Ingriðr],2015-05-09
 490,Augmentation of Arms,2015-09-05
 490,Queen's Cypher [Slaine],2019-05-04
-490,Queen's Cypher [],2020-05-02
+490,Queen's Cypher,2020-05-02
 1294,Duchess,2005-05-14
 1294,Countess,1996-11-09
 1294,Stag's Heart,2004-01-24
@@ -516,7 +516,7 @@ PersonID,Award,Date
 228,Walker of the Way,2017-05-06
 228,Cordon Royal [Lief III],2017-11-11
 228,Queen's Cypher [Ansteys],2017-11-11
-228,Queen's Cypher of Atenveldt [],2018-11-03
+228,Queen's Cypher of Atenveldt,2018-11-03
 228,Saint Louis with the Staff of Caer Galen,2018-12-08
 228,Augmentation of Arms,2019-02-23
 228,Sigil of AEthelmearc,2019-02-23
@@ -534,11 +534,11 @@ PersonID,Award,Date
 10706,Russian Thistle of al-Barran,2012-07-28
 10706,Award of Arms,2000-08-05
 10706,Fellowship of the Boar of Tir Ysgithr - Vert,2000-10-31
-10706,Queen's Cypher of Atenveldt [],2000-11-04
-10706,Queen's Cypher of Atenveldt [],2002-05-04
-10706,Queen's Grace of Atenveldt [],2004-08-07
-10706,Queen's Cypher of Atenveldt [],2005-05-07
-10706,Commander of the Queen's Grace [],2005-09-03
+10706,Queen's Cypher of Atenveldt,2000-11-04
+10706,Queen's Cypher of Atenveldt,2002-05-04
+10706,Queen's Grace of Atenveldt,2004-08-07
+10706,Queen's Cypher of Atenveldt,2005-05-07
+10706,Commander of the Queen's Grace,2005-09-03
 10706,Lady of the Rose,2009-05-02
 10706,Fellowship of the Boar of Tir Ysgithr - Counter-Ermine,2010-03-20
 10706,Heart of the Scorpion of al-Barran,2012-12-15
@@ -562,7 +562,7 @@ PersonID,Award,Date
 10555,Scorpion of al-Barran,2012-05-25
 10555,Award of Arms,1999-02-14
 10555,Fellowship of the Boar of Tir Ysgithr - Argent,2002-12-15
-10555,Queen's Cypher of Atenveldt [],2003-11-01
+10555,Queen's Cypher of Atenveldt,2003-11-01
 10555,Guardians of Atenveldt,2008-03-23
 10555,Heart of the Scorpion of al-Barran,2013-08-10
 10555,Queen's Cypher [Cecilia],2014-11-08
@@ -630,7 +630,7 @@ PersonID,Award,Date
 2419,Heart of the Scorpion of al-Barran,2013-12-21
 2419,Baron's Thistle of Fontaine,2014-07-04
 2419,Augmentation of Arms,2015-09-05
-2419,Queen's Grace of Atenveldt [],2016-02-27
+2419,Queen's Grace of Atenveldt,2016-02-27
 2419,Courier of Radiance,2018-02-25
 2419,Cypher of the Gratia Coronae,2021-01-02
 2419,Queen's Cypher [Anna],2023-01-14
@@ -659,7 +659,7 @@ PersonID,Award,Date
 230,Cordon Royal [Garick],2013-05-11
 230,Queen's Cypher [Slaine],2019-05-04
 230,Hydra Order of Fontaine,2023-09-03
-230,Queen's Grace [],2023-11-04
+230,Queen's Grace,2023-11-04
 230,Queen's Cypher [Adrien],2025-01-18
 230,Cordon Royal [Hawkrill],2025-01-18
 230,Augmentation of Arms,2025-07-19
@@ -682,7 +682,7 @@ PersonID,Award,Date
 1939,Scorpion's Favor of al-Barran,2016-05-27
 1939,Scorpion's Favor of al-Barran,2022-05-28
 1939,Queen's Grace [Anna],2023-01-14
-1939,Queen's Cypher [],2023-07-01
+1939,Queen's Cypher,2023-07-01
 11807,Duchess -- Atenveldt : Outlands,2025-07-19
 11807,Countess -- Atenveldt,2005-05-07
 11807,Laurel -- Atenveldt,2010-10-02
@@ -698,25 +698,25 @@ PersonID,Award,Date
 11807,Purple Clarion,2009-06-06
 11807,l'Order de la Lune Bleue of Twin Moons,2015-07-18
 11807,Award of Arms,2002-03-31
-11807,Queen's Cypher of Atenveldt [],2002-11-02
-11807,Queen's Cypher of Atenveldt [],2004-11-06
+11807,Queen's Cypher of Atenveldt,2002-11-02
+11807,Queen's Cypher of Atenveldt,2004-11-06
 11807,Lady of the Rose,2005-05-07
-11807,King's Sigil [],2005-05-07
+11807,King's Sigil,2005-05-07
 11807,Fellowship of the Boar of Tir Ysgithr - Vert,2006-03-18
-11807,Queen's Cypher of Atenveldt [],2006-05-06
-11807,Queen's Cypher of Atenveldt [],2006-11-04
-11807,Queen's Cypher of Atenveldt [],2008-05-03
+11807,Queen's Cypher of Atenveldt,2006-05-06
+11807,Queen's Cypher of Atenveldt,2006-11-04
+11807,Queen's Cypher of Atenveldt,2008-05-03
 11807,Coeur d'Azur,2008-11-22
-11807,King's Sigil [],2009-05-02
-11807,Queen's Cypher of Atenveldt [],2009-05-02
+11807,King's Sigil,2009-05-02
+11807,Queen's Cypher of Atenveldt,2009-05-02
 11807,Silver Cap,2011-09-03
-11807,Queen's Cypher of Atenveldt [],2014-05-03
-11807,King's Sigil [],2016-05-07
-11807,Queen's Cypher of Atenveldt [],2016-05-07
-11807,King's Sigil [],2017-11-04
-11807,Queen's Cypher of Atenveldt [],2017-11-04
-11807,Queen's Cypher of Atenveldt [],2019-11-02
-11807,Queen's Cypher [],2024-01-24
+11807,Queen's Cypher of Atenveldt,2014-05-03
+11807,King's Sigil,2016-05-07
+11807,Queen's Cypher of Atenveldt,2016-05-07
+11807,King's Sigil,2017-11-04
+11807,Queen's Cypher of Atenveldt,2017-11-04
+11807,Queen's Cypher of Atenveldt,2019-11-02
+11807,Queen's Cypher,2024-01-24
 11807,Queen's Cypher [Adrien],2024-10-19
 11807,Cordon Royal [Simon],2025-07-19
 929,Countess,1977-12-17
@@ -767,7 +767,7 @@ PersonID,Award,Date
 2189,Iris of Merit,1980-02-23
 2189,Stag,2019-04-13
 2189,Argent Fleece,2019-09-28
-2189,King's Gauntlet [],1979-11-18
+2189,King's Gauntlet,1979-11-18
 2189,Baroness of the Court -- Outlands,2025-05-10
 2189,Leaping Stag*,1985-10-19
 2189,Heart of the Sable Storm,1981-03-07
@@ -849,7 +849,7 @@ PersonID,Award,Date
 1195,Flower,1999-09-11
 1195,Iron Hart,2003-11-08
 1195,Light of Atenveldt,1978-09-09
-1195,King's Gauntlet [],1979-11-18
+1195,King's Gauntlet,1979-11-18
 1195,Stag's Heart,1993-09-11
 1195,Stag's Blood,1996-02-18
 1195,Stag and Chalice,2010-03-13
@@ -919,7 +919,7 @@ PersonID,Award,Date
 1037,Russian Thistle of al-Barran,2016-12-17
 1037,Award of Arms,1990-09-15
 1037,Lady of the Rose,1991-06-01
-1037,Jeweled Ring [],2014-04-04
+1037,Jeweled Ring,2014-04-04
 1463,Countess,1994-09-10
 1463,Velvet Owl,1995-09-09
 1463,Argent Comet of Meridies,1995-09-09
@@ -936,7 +936,7 @@ PersonID,Award,Date
 10431,Scales of Dragonsspine,2012-02-04
 10431,Dragon's Fire of Dragonsspine,2012-06-16
 10431,Award of Arms,1991-04-13
-10431,Queen's Order of Courtesy of Atlantia [],1993-11-20
+10431,Queen's Order of Courtesy of Atlantia,1993-11-20
 10431,Mark of Excellence of Dun Carraig*,1993-11-20
 10431,Lady of the Rose,1995-04-01
 10431,Sea-Hawk,1998-08-13
@@ -956,7 +956,7 @@ PersonID,Award,Date
 10384,Silver Chalice,1988-05-21
 10384,Dragon's Claw of Dragonsspine,2010-01-30
 10384,Award of Arms,1986-01-11
-10384,Queen's Order of Courtesy of Atlantia [],1992-11-14
+10384,Queen's Order of Courtesy of Atlantia,1992-11-14
 10384,Augmentation of Arms,1997-08-13
 10384,Queen's Cypher [Sabine],2009-10-10
 10384,Cordon Royal [Maelgwn III],2009-11-14
@@ -978,33 +978,33 @@ PersonID,Award,Date
 11836,Leaf of Merit,2002-06-22
 11836,Westermark,1990-12-31
 11836,Award of Arms,1990-04-21
-11836,Queen's Cypher of the West [],1990-08-25
-11836,Queen's Cypher of the West [],1992-05-02
+11836,Queen's Cypher of the West,1990-08-25
+11836,Queen's Cypher of the West,1992-05-02
 11836,Wreath of Valor,1992-10-03
 11836,Wreath of Chivalry,1992-10-03
 11836,Torse of Honor,1993-03-27
-11836,Queen's Cypher of the West [],1993-05-01
-11836,Queen's Cypher of the West [],1994-01-15
+11836,Queen's Cypher of the West,1993-05-01
+11836,Queen's Cypher of the West,1994-01-15
 11836,Commendabilis,1994-10-01
 11836,Wreath of Valor,1994-10-01
 11836,Wreath of Chivalry,1994-10-01
-11836,Queen's Cypher of the West [],1995-01-07
-11836,Prince's Cypher of Lochac [],1995-12-09
+11836,Queen's Cypher of the West,1995-01-07
+11836,Prince's Cypher of Lochac,1995-12-09
 11836,Silver Ivy,1996-01-06
-11836,Queen's Cypher of the West [],1996-01-06
-11836,Prince's Token [],1996-01-27
+11836,Queen's Cypher of the West,1996-01-06
+11836,Prince's Token,1996-01-27
 11836,Royal Cipher of Lochac,1996-09-14
-11836,Queen's  Grace of the West [],1996-11-23
-11836,Queen's Cypher of the West [],1997-01-04
-11836,Queen's Cypher of the West [],1999-01-02
+11836,Queen's  Grace of the West,1996-11-23
+11836,Queen's Cypher of the West,1997-01-04
+11836,Queen's Cypher of the West,1999-01-02
 11836,Old Battered Helm,1999-10-03
 11836,Corolla Muralis,1999-10-16
-11836,Princess' Favor of the Mists [],1999-11-20
-11836,Princess' Favor of the Mists [],2000-05-13
-11836,Queen's Cypher of the West [],2000-08-26
+11836,Princess' Favor of the Mists,1999-11-20
+11836,Princess' Favor of the Mists,2000-05-13
+11836,Queen's Cypher of the West,2000-08-26
 11836,Commendabilis,2002-03-23
 11836,Defender of the West,2002-08-17
-11836,Princess' Favor of the Mists [],2003-11-08
+11836,Princess' Favor of the Mists,2003-11-08
 11836,Cross of Lochac,2005-08-18
 11836,Augmentation of Arms,2021-05-01
 11836,Crab's Claw,2021-06-26
@@ -1086,7 +1086,7 @@ PersonID,Award,Date
 10679,Star of the Desert,2010-02-14
 10679,Honor of SunDragon,1999-09-12
 10679,Dragon's Fury of SunDragon,1999-10-31
-10679,Queen's Cypher of Atenveldt [],2001-11-03
+10679,Queen's Cypher of Atenveldt,2001-11-03
 930,Countess,2002-11-09
 930,Pelican,1995-01-07
 930,Flower,1996-05-26
@@ -1177,25 +1177,25 @@ PersonID,Award,Date
 631,Queen's Cypher [Kathryn III],2015-10-03
 631,St. Stephan of the Citadel,2015-10-24
 631,Throne Favor of the Summits,2018-10-04
-631,Baron's Keystone [],2023-03-04
+631,Baron's Keystone,2023-03-04
 11022,Count -- Artemisia,2008-03-08
 11022,Viscount -- Artemisia,1997-07-12
 11022,KSCA -- Artemisia,1991-10-12
 11022,Pelican -- Artemisia,1996-08-16
 11022,"Lion of Atenveldt, Defender of the Dream",1998-01-17
 11022,Gryphon's Talon*,1991-05-11
-11022,Gryphon's Heart of the Principality of Artemisia* [],1997-07-12
-11022,Gryphon's Heart of the Principality of Artemisia* [],1998-01-10
+11022,Gryphon's Heart of the Principality of Artemisia*,1997-07-12
+11022,Gryphon's Heart of the Principality of Artemisia*,1998-01-10
 11022,Award of Arms,1991-04-13
 11022,Principality Artemisian Order of Grace* (closed),1996-07-06
-11022,King's Sigil [],1996-09-07
+11022,King's Sigil,1996-09-07
 11022,Gryphon's Heart of Artemisia,2015-03-07
 2285,Countess -- Outlands,2009-11-14
 2285,Stag's Heart,2007-01-06
 2285,Argent Hart,2010-07-04
 2285,Aspen of Caerthe,2006-09-09
 2285,Award of Arms,2002-07-05
-2285,Cordon Royal [],2006-10-21
+2285,Cordon Royal,2006-10-21
 2285,Lady of the Rose,2009-11-14
 11705,Countess -- Drachenwald,2010-01-09
 11705,Laurel -- Drachenwald,2006-08-25
@@ -1235,11 +1235,11 @@ PersonID,Award,Date
 10134,Gilded Leaf of Caerthe,2011-01-08
 10134,Award of Arms,1989-02-18
 10134,Thegns and Bannthegns,2004-10-02
-10134,Queen's Grace of Atenveldt [],1987-05-03
-10134,Queen's Grace of Atenveldt [],1996-05-11
-10134,King's Sigil [],1998-03-07
+10134,Queen's Grace of Atenveldt,1987-05-03
+10134,Queen's Grace of Atenveldt,1996-05-11
+10134,King's Sigil,1998-03-07
 10134,Guardians of Atenveldt,2002-03-02
-10134,Queen's Cypher of Atenveldt [],2003-11-01
+10134,Queen's Cypher of Atenveldt,2003-11-01
 10134,Golden Feather of Mag Mor,2006-10-21
 10134,Venerable Guard,2008-05-10
 10134,Fallen Snow,2008-07-04
@@ -1253,7 +1253,7 @@ PersonID,Award,Date
 10882,Gryphon's Paw of the Summits,2003-12-13
 10882,Throne Favor of the Summits,2008-12-13
 10882,Silver Berberie of the Summits,2008-12-13
-10882,Forget-me-Not [],2009-07-18
+10882,Forget-me-Not,2009-07-18
 10882,Lady of the Rose,2015-05-09
 10882,Queen's Cypher [Martine],2019-11-09
 10882,Queen's Cypher [Nerissa],2021-10-01
@@ -1293,27 +1293,27 @@ PersonID,Award,Date
 11439,Honor of SunDragon,1997-04-26
 11439,Dragon's Scale of SunDragon,1997-07-13
 11439,"Guardian of Atenveldt, Commander",1998-03-08
-11439,King's Sigil [],1999-05-01
-11439,Queen's Grace of Atenveldt [],1999-08-14
-11439,King's Sigil [],2001-11-03
+11439,King's Sigil,1999-05-01
+11439,Queen's Grace of Atenveldt,1999-08-14
+11439,King's Sigil,2001-11-03
 11439,Augmentation of Arms,2003-05-03
-11439,King's Sigil [],2003-11-01
-11439,Commander of the Queen's Grace [],2005-05-07
-11439,King's Sigil [],2005-05-07
-11439,King's Sigil [],2007-05-05
-11439,King's Sigil [],2007-11-03
-11439,Queen's Cypher of Atenveldt [],2007-11-03
+11439,King's Sigil,2003-11-01
+11439,Commander of the Queen's Grace,2005-05-07
+11439,King's Sigil,2005-05-07
+11439,King's Sigil,2007-05-05
+11439,King's Sigil,2007-11-03
+11439,Queen's Cypher of Atenveldt,2007-11-03
 11439,Fish,2007-11-03
-11439,King's Sigil [],2008-05-03
-11439,King's Sigil [],2008-11-01
-11439,Queen's Cypher of Atenveldt [],2008-11-01
-11439,King's Sigil [],2009-11-07
-11439,Queen's Cypher of Atenveldt [],2009-11-07
-11439,King's Sigil [],2015-11-07
-11439,Queen's Cypher of Atenveldt [],2015-11-07
-11439,King's Sigil [],2016-11-05
-11439,King's Sigil [],2017-05-06
-11439,King's Sigil [],2017-11-04
+11439,King's Sigil,2008-05-03
+11439,King's Sigil,2008-11-01
+11439,Queen's Cypher of Atenveldt,2008-11-01
+11439,King's Sigil,2009-11-07
+11439,Queen's Cypher of Atenveldt,2009-11-07
+11439,King's Sigil,2015-11-07
+11439,Queen's Cypher of Atenveldt,2015-11-07
+11439,King's Sigil,2016-11-05
+11439,King's Sigil,2017-05-06
+11439,King's Sigil,2017-11-04
 11439,Cordon Royal [Jaxarticus II],2018-05-05
 11439,Cordon Royal [Béla VII],2021-10-01
 11439,Queen's Cypher [Nerissa],2021-12-18
@@ -1327,17 +1327,17 @@ PersonID,Award,Date
 11438,Star of the Desert,2018-07-07
 11438,l'Order du Coeur d'Ambre of Twin Moons,2016-06-11
 11438,Award of Arms,2007-09-08
-11438,King's Sigil [],2007-05-05
-11438,King's Sigil [],2007-11-03
-11438,Queen's Cypher of Atenveldt [],2007-11-03
-11438,Queen's Cypher of Atenveldt [],2008-11-01
-11438,Queen's Grace of Atenveldt [],2015-06-14
-11438,King's Sigil [],2015-11-07
-11438,Queen's Cypher of Atenveldt [],2015-11-07
+11438,King's Sigil,2007-05-05
+11438,King's Sigil,2007-11-03
+11438,Queen's Cypher of Atenveldt,2007-11-03
+11438,Queen's Cypher of Atenveldt,2008-11-01
+11438,Queen's Grace of Atenveldt,2015-06-14
+11438,King's Sigil,2015-11-07
+11438,Queen's Cypher of Atenveldt,2015-11-07
 11438,Lady of the Rose,2016-05-07
-11438,Commander of the Queen's Grace [],2016-08-27
-11438,King's Sigil [],2017-05-06
-11438,King's Sigil [],2017-11-04
+11438,Commander of the Queen's Grace,2016-08-27
+11438,King's Sigil,2017-05-06
+11438,King's Sigil,2017-11-04
 11438,Queen's Cypher [Anna],2018-05-05
 11438,Queen's Cypher [Slaine],2019-05-04
 11438,Cordon Royal [Béla VII],2021-10-01
@@ -1564,7 +1564,7 @@ PersonID,Award,Date
 2510,Thegns and Bannthegns,2002-03-30
 2510,Territorial Baroness - Retired -- Sundragon - Atenveldt (10/30/99 - 03/30/02),2002-03-30
 2510,Honor of SunDragon,1999-09-12
-2510,King's Sigil [],2001-10-03
+2510,King's Sigil,2001-10-03
 2510,Queen's Grace of Atenveldt [Haleya],2001-11-03
 2510,Dragon's Scale of SunDragon,2002-07-20
 2510,Dragon's Heart of SunDragon,2002-10-20
@@ -1587,7 +1587,7 @@ PersonID,Award,Date
 11408,Baroness of the Court -- Outlands,2024-01-20
 11408,Corde de Guerre of Caid,2008-08-08
 11408,Signum Regni,2009-11-07
-11408,King's Favor  [],2009-11-07
+11408,King's Favor,2009-11-07
 11408,Signum Reginae of Caid,2010-11-06
 11408,Legion of Courtesy of Caid,2013-11-02
 11408,Signum Regni,2014-11-01
@@ -1637,7 +1637,7 @@ PersonID,Award,Date
 1669,Commander of the Solar Phoenix*,1991-09-14
 1669,Award of Arms,1977-05-30
 1669,Lady of the Dove*,1978-07-08
-1669,Queen's Grace of Atenveldt [],2008-08-02
+1669,Queen's Grace of Atenveldt,2008-08-02
 362,Viscountess,1980-01-19
 362,Pelican,1981-10-18
 362,Laurel,1987-05-24
@@ -1735,10 +1735,10 @@ PersonID,Award,Date
 795,Dragon's Fury of SunDragon,1998-08-08
 795,Guardians of Atenveldt,2001-05-20
 795,King's Sigil [Gallchobar],2001-11-03
-795,Queen's Cypher of Atenveldt [],2001-11-03
+795,Queen's Cypher of Atenveldt,2001-11-03
 795,Guardians of Atenveldt,2002-03-02
 795,Commander of the Queen's Grace [Alessandra],2002-05-04
-795,Queen's Grace of Atenveldt [],2002-05-04
+795,Queen's Grace of Atenveldt,2002-05-04
 10567,Viscount -- Northshield,1996-11-09
 10567,KSCA -- Middle,1995-01-07
 10567,Laurel -- Middle,1995-03-04
@@ -1758,17 +1758,17 @@ PersonID,Award,Date
 11023,Grant of Arms,1991-04-13
 11023,Light of Atenveldt,1992-05-02
 11023,Pillar of Artemesia*,1991-05-11
-11023,Gryphon's Heart of the Principality of Artemisia* [],1992-07-11
-11023,Gryphon's Heart of the Principality of Artemisia* [],1998-01-10
+11023,Gryphon's Heart of the Principality of Artemisia*,1992-07-11
+11023,Gryphon's Heart of the Principality of Artemisia*,1998-01-10
 11023,Award of Arms,1986-11-22
-11023,Queen's Cypher of Atenveldt [],1996-09-07
+11023,Queen's Cypher of Atenveldt,1996-09-07
 11023,Maple Leaf*,1996-12-14
 11023,Lady of the Papillon* (closed),1997-07-12
 11023,Queen's Confidence of Artemisia,1998-07-11
-11023,King's Council of Artemisia [],1998-11-21
+11023,King's Council of Artemisia,1998-11-21
 11023,Queen's Confidence of Artemisia,1998-12-12
 11023,Gryphon's Heart of Artemisia,1999-06-19
-11023,King's Council of Artemisia [],2008-03-08
+11023,King's Council of Artemisia,2008-03-08
 11884,Viscount -- Cynagua,1997-07-12
 11884,KSCA -- West,1995-06-19
 11884,Leaf of Merit,1999-05-30
@@ -1779,9 +1779,9 @@ PersonID,Award,Date
 10046,Viscountess -- Mists,2001-11-10
 10046,Leaf of Merit,2000-09-23
 10046,Award of Arms,1998-04-04
-10046,Queen's Cypher of the West [],1999-08-28
-10046,Princess' Favor of the Mists [],2000-11-18
-10046,Queen's Cypher of the West [],2001-01-06
+10046,Queen's Cypher of the West,1999-08-28
+10046,Princess' Favor of the Mists,2000-11-18
+10046,Queen's Cypher of the West,2001-01-06
 10046,Dames de la Mer of the Mists,2001-11-10
 10337,Viscount -- Mists,2001-11-10
 10337,KSCA -- West,1998-08-29
@@ -1789,13 +1789,13 @@ PersonID,Award,Date
 10337,Rose Leaf,2001-09-29
 10337,Sable Lion of Caerthe,2014-01-04
 10337,Award of Arms,1993-05-08
-10337,Princess' Order of Grace of the Mists [],1997-05-17
+10337,Princess' Order of Grace of the Mists,1997-05-17
 10337,Wreath of Chivalry,1997-05-25
 10337,Defender of the West,1997-07-05
-10337,Queen's Cypher of the West [],1997-08-23
+10337,Queen's Cypher of the West,1997-08-23
 10337,Torse of Honor,1998-04-03
-10337,Queen's Cypher of the West [],1998-08-29
-10337,Princess' Favor of the Mists [],2001-11-10
+10337,Queen's Cypher of the West,1998-08-29
+10337,Princess' Favor of the Mists,2001-11-10
 11428,Viscount -- Insulae Draconis,2010-12-04
 11428,KSCA -- Drachenwald,2013-02-02
 11428,Grant of Arms,2008-05-17
@@ -1880,7 +1880,7 @@ PersonID,Award,Date
 10238,Ensis Honoris of the Citadel,2014-01-25
 10238,Calyx Honoris of the Citadel,2022-12-10
 10238,Award of Arms,2007-06-23
-10238,Baron's Keystone [],2023-03-04
+10238,Baron's Keystone,2023-03-04
 1415,Territorial Baroness of the Citadel,2023-03-04
 1415,Pelican,1992-04-05
 1415,Laurel,2004-01-17
@@ -1975,7 +1975,7 @@ PersonID,Award,Date
 335,Venerable Guard,1991-07-27
 335,Heart of the Scorpion of al-Barran,1994-05-29
 335,Cordon Royal [Artan IIII],1994-11-05
-335,Meridian Majesty [],1998-06-20
+335,Meridian Majesty,1998-06-20
 335,Knights Pensioners of the Venerable Guard,2009-02-15
 1752,KSCA,1979-05-27
 1752,Russian Thistle of al-Barran,2005-05-27
@@ -1994,7 +1994,7 @@ PersonID,Award,Date
 711,Aspen of Caerthe,1986-01-04
 711,Sable Lion of Caerthe,1998-01-03
 711,Award of Arms,1979-05-26
-711,Princess' Order of Courtesy* [],1991-06-22
+711,Princess' Order of Courtesy*,1991-06-22
 711,Order of Evan,1994-05-31
 711,Keystone of Caerthe,2009-06-27
 711,Order of Excellence,2017-01-07
@@ -2207,7 +2207,7 @@ PersonID,Award,Date
 887,Award of Arms,1980-06-28
 887,Territorial Baroness - Retired -- STORVIK,1991-09-14
 887,Fellow of University of Atlantia,1981-03-28
-887,King's Award of Excellence [],1987-10-03
+887,King's Award of Excellence,1987-10-03
 887,Doctor of the University of Atlantia,1990-07-21
 1579,KSCA,1989-02-19
 1579,Laurel,1991-06-16
@@ -2280,7 +2280,7 @@ PersonID,Award,Date
 2172,Award of Arms,1982-03-20
 2172,Fellowship of the Boar of Tir Ysgithr - Purpure,1992-01-11
 2172,Bronze Tower,2003-01-25
-2172,Queen's Honour of Distinction [],2003-03-01
+2172,Queen's Honour of Distinction,2003-03-01
 1545,KSCA,1989-09-17
 1545,Hawk's Lure,1985-10-19
 1545,Stag's Heart,1988-03-26
@@ -2302,11 +2302,11 @@ PersonID,Award,Date
 445,Iris of Merit,1992-08-22
 445,Stag,1998-12-12
 445,Sable Thistle,1985-06-15
-445,Queen's Glove of Ansteorra [],1987-06-20
+445,Queen's Glove of Ansteorra,1987-06-20
 445,Baroness of the Court,1987-11-21
-445,King's Gauntlet [],1988-07-23
-445,Queen's Glove of Ansteorra [],1989-01-28
-445,Queen's Glove of Ansteorra [],1990-07-21
+445,King's Gauntlet,1988-07-23
+445,Queen's Glove of Ansteorra,1989-01-28
+445,Queen's Glove of Ansteorra,1990-07-21
 445,Trefoil,2007-12-15
 445,Stag and Chalice,2017-06-25
 445,Silver Tyne,2018-11-10
@@ -2512,7 +2512,7 @@ PersonID,Award,Date
 765,Golden Ring of Unser Hafen,2005-07-02
 765,Award of Arms,1985-01-05
 765,Territorial Baron - Retired -- UNSER HAFEN 1/26/2002- 10/9/2004,2004-10-09
-765,King's Favor [],1992-03-07
+765,King's Favor,1992-03-07
 765,Corona Graminea of Unser Hafen,1996-02-17
 765,Cordon Royal [Irel II],1996-11-09
 765,Walker of the Way,1997-05-03
@@ -2666,7 +2666,7 @@ PersonID,Award,Date
 10141,Award of Arms,1986-01-04
 10141,Crodh Catha of Mag Mor,1995-01-01
 10141,Gwyneth Clarsach,1996-12-14
-10141,Queen's Endorsement of Distinction [],1997-06-28
+10141,Queen's Endorsement of Distinction,1997-06-28
 10141,Cridhe Mor,1999-12-12
 10141,Thegn of Calontir,2000-09-30
 10141,Thegn of Calontir,2001-10-13
@@ -2680,7 +2680,7 @@ PersonID,Award,Date
 554,Grant of Arms,1995-06-11
 554,Light of Atenveldt,1993-06-20
 554,Stag's Heart,2001-02-03
-554,Gryphon's Heart of the Principality of Artemisia* [],1990-01-13
+554,Gryphon's Heart of the Principality of Artemisia*,1990-01-13
 554,Pillar of Artemesia*,1992-01-11
 554,White Lark of Loch Salann,1989-12-31
 554,Crystal of the Salt Waste of Loch Salann,1990-12-08
@@ -2707,7 +2707,7 @@ PersonID,Award,Date
 1714,Sable Axe,1991-07-31
 1714,Crimson Mace of Twin Moons,1993-11-09
 1714,Award of Arms,1991-11-09
-1714,Queen's Grace of Atenveldt [],1998-08-22
+1714,Queen's Grace of Atenveldt,1998-08-22
 1739,Laurel,1996-02-18
 1739,Trefoil,1994-12-10
 1739,Russian Thistle of al-Barran,1997-05-24
@@ -2771,7 +2771,7 @@ PersonID,Award,Date
 1512,Crown's Favor (West),2008-08-04
 1512,Queen's Cypher [Astriðr],2008-11-08
 1512,Harp and Chalice of Caer Galen,2011-03-26
-1512,King's Council of Artemisia [],2012-08-04
+1512,King's Council of Artemisia,2012-08-04
 1512,Queen's Cypher [Drahomira],2012-10-20
 1512,Cordon Royal [Flanagan],2012-10-20
 1512,Walker of the Way,2018-02-24
@@ -2797,7 +2797,7 @@ PersonID,Award,Date
 10618,Moon of Carolingia,1996-11-02
 10618,Daystar of Carolingia,1997-01-25
 10618,Perseus of Carolingia,1999-06-27
-10618,King's Esteem of Merit [],2010-09-25
+10618,King's Esteem of Merit,2010-09-25
 2595,Laurel,1996-10-12
 2595,KSCA,1999-05-30
 2595,Pelican -- Outlands,2012-11-10
@@ -3126,8 +3126,8 @@ PersonID,Award,Date
 10317,Aspen of Caerthe,2009-01-03
 10317,Gilded Leaf of Caerthe,2010-09-04
 10317,Award of Arms,1995-11-05
-10317,Prince's Sigil* [],1997-07-19
-10317,Queen's Cypher of Atenveldt [],2004-05-01
+10317,Prince's Sigil*,1997-07-19
+10317,Queen's Cypher of Atenveldt,2004-05-01
 762,Laurel,2000-11-04
 762,Flower,1997-10-11
 762,Argent Hart,1996-10-05
@@ -3459,7 +3459,7 @@ PersonID,Award,Date
 625,Gilded Leaf of Caerthe,1986-06-15
 625,Award of Arms,1981-10-18
 625,Gentle Dragon,1982-05-08
-625,Queen's Order of Courtesy [],1989-05-13
+625,Queen's Order of Courtesy,1989-05-13
 549,Laurel,2004-01-03
 549,Flower,2000-01-08
 549,Stag's Heart,2005-09-03
@@ -3500,9 +3500,9 @@ PersonID,Award,Date
 11829,Crimson Mace of Twin Moons,2018-10-26
 11829,l'Order de la Lune Bleue of Twin Moons,2019-06-15
 11829,Award of Arms,1993-07-28
-11829,Solar Heart [],1994-11-09
-11829,King's Sigil [],2008-11-01
-11829,King's Sigil [],2016-05-07
+11829,Solar Heart,1994-11-09
+11829,King's Sigil,2008-11-01
+11829,King's Sigil,2016-05-07
 11829,Silver Cap,2017-10-28
 11829,Harvests Moon,2020-11-14
 11829,Cypher of the Gratia Coronae,2021-01-02
@@ -3572,7 +3572,7 @@ PersonID,Award,Date
 1417,Baron of the Court -- Meridies,1992-04-04
 1417,Argent Comet of Meridies,1993-06-26
 1417,Award of Arms,1987-04-04
-1417,Sovereign's Pleasure [],2000-09-09
+1417,Sovereign's Pleasure,2000-09-09
 1417,Meridian Cross,2004-03-29
 1517,Laurel -- OUTLANDS,2004-10-09
 1517,Flower,2001-04-14
@@ -3732,7 +3732,7 @@ PersonID,Award,Date
 1774,Stag's Heart,2004-01-24
 1774,Trefoil,2007-04-21
 1774,Award of Arms,1994-03-12
-1774,Queen's Rapier of Ansteorra [],1998-08-14
+1774,Queen's Rapier of Ansteorra,1998-08-14
 1774,Queen's Cypher [Chiara II],2005-10-29
 1774,Queen's Grace [Claudia],2006-11-04
 1676,KSCA -- Outlands,2006-07-30
@@ -3783,7 +3783,7 @@ PersonID,Award,Date
 11296,Award of Arms,2001-08-25
 11296,"Territorial Baroness - Retired -- Vinhold, West 10/16/04-09/30/06",2006-09-30
 11296,Corolla Vitae,2003-12-06
-11296,Princess' Favor of the Mists [],2004-05-15
+11296,Princess' Favor of the Mists,2004-05-15
 11296,Guardians of the Golden Flame,2020-01-25
 11296,Award of Excellence,2009-01-17
 11296,Eagle's Feather,2010-01-16
@@ -4059,7 +4059,7 @@ PersonID,Award,Date
 1884,Venerable Guard,2015-05-23
 1884,Cordon Royal [Tam],2015-10-03
 1884,Cordon Royal [Jaxarticus II],2018-05-05
-1884,Cordon Royal [],2019-05-04
+1884,Cordon Royal,2019-05-04
 1884,Cordon Royal [Jaxarticus III],2023-01-14
 1884,Queen's Grace [Adrien],2025-01-18
 11018,Pelican -- Artemisia,2009-07-18
@@ -4386,7 +4386,7 @@ PersonID,Award,Date
 2139,Laurel -- Outlands,2012-04-21
 2139,Flower,2008-07-26
 2139,Argent Hart,2007-07-07
-2139,Gryphon's Heart of the Principality of Artemisia* [],2007-11-30
+2139,Gryphon's Heart of the Principality of Artemisia*,2007-11-30
 2139,Builders of the Portcullis of Unser Hafen,2006-01-14
 2139,Golden Ring of Unser Hafen,2009-08-01
 2139,Award of Arms,2005-01-29
@@ -4508,9 +4508,9 @@ PersonID,Award,Date
 10753,Sable Lion of Caerthe,2013-01-05
 10753,Aspen of Caerthe,2016-09-02
 10753,Award of Arms,1995-10-21
-10753,King's Favor [],1996-05-15
+10753,King's Favor,1996-05-15
 10753,Sword of Calontir,1997-02-15
-10753,King's Favor [],2012-03-24
+10753,King's Favor,2012-03-24
 1409,Pelican -- Outlands,2013-05-04
 1409,Stag,2011-01-08
 1409,White Scarf of the Outlands,2012-07-22
@@ -4679,7 +4679,7 @@ PersonID,Award,Date
 10506,Territorial Baroness - Retired -- Fontaine dans Sable (11/01/14 - 04/22/17),2017-04-22
 10506,Mermaid's Grace of Fontaine,2014-07-04
 10506,Queen's Cypher [Kathryn III],2015-10-03
-10506,Baron's Keystone [],2019-04-13
+10506,Baron's Keystone,2019-04-13
 10506,Mermaid's Grace of Fontaine,2019-08-31
 10506,Fleur and Fountain,2023-04-23
 10506,Queen's Grace [Mariana],2025-03-22
@@ -4715,7 +4715,7 @@ PersonID,Award,Date
 10312,Scorpion of al-Barran,2009-05-23
 10312,Russian Thistle of al-Barran,2014-04-12
 10312,Award of Arms,2005-09-02
-10312,Queen's Cypher of Atenveldt [],2007-05-05
+10312,Queen's Cypher of Atenveldt,2007-05-05
 10312,Queen's Cypher [Drahomira],2012-11-10
 10824,KSCA -- Outlands,2015-02-28
 10824,Iron Hart,2014-03-08
@@ -4813,10 +4813,10 @@ PersonID,Award,Date
 10703,Queen's Cypher [Anna IV],2018-11-10
 10703,Cordon Royal [Iohann],2019-11-09
 10703,Sable Garter of al-Barran,2023-02-04
-10703,Queen's Cypher [],2023-07-01
+10703,Queen's Cypher,2023-07-01
 10703,Queen's Grace [Ymanie],2023-12-09
 10703,Cordon Royal [Mordygan II],2024-01-20
-10703,Queen's Cypher [],2025-01-18
+10703,Queen's Cypher,2025-01-18
 10281,Defense -- Outlands,2015-11-14
 10281,White Scarf of the Outlands,2013-11-09
 10281,Silver Tyne,2009-01-24
@@ -5079,7 +5079,7 @@ PersonID,Award,Date
 2025,Legion of Gallantry of the Outlands,2010-02-13
 2025,Vane,2016-04-30
 2025,Guardians of the Saguaro,2022-12-17
-2025,King's Sigil [],2023-11-11
+2025,King's Sigil,2023-11-11
 10783,KSCA -- Outlands,2017-02-25
 10783,Iron Hart,2015-05-10
 10783,Stag's Blood,2013-02-17
@@ -5088,7 +5088,7 @@ PersonID,Award,Date
 10783,Award of Arms,1999-08-18
 10783,Dreamer's Cup,2015-01-03
 10783,Legion of Gallantry of the Outlands,2016-10-15
-10783,Prince's Token [],2018-01-27
+10783,Prince's Token,2018-01-27
 10783,Coronet's Smile,2023-01-07
 10772,KSCA -- Outlands,2017-02-25
 10772,Iron Hart,2016-05-14
@@ -5137,7 +5137,7 @@ PersonID,Award,Date
 10169,Territorial Baroness - Retired -- Caerthe - 08/03/13-02/06/16,2016-02-06
 10169,Popular Company of Sojourners,2011-08-19
 10169,Cordon of Honor of Caerthe,2013-01-05
-10169,Queen's Cypher [],2022-01-15
+10169,Queen's Cypher,2022-01-15
 10022,Defense -- Outlands,2017-04-08
 10022,White Scarf of the Outlands,1995-05-13
 10022,Flower,2019-07-12
@@ -5216,7 +5216,7 @@ PersonID,Award,Date
 10463,Aspen of Caerthe,2013-10-12
 10463,Gilded Leaf of Caerthe,2014-08-31
 10463,Award of Arms,2005-02-05
-10463,Queen's Endorsement of Distinction [],2006-09-09
+10463,Queen's Endorsement of Distinction,2006-09-09
 10463,Noble's Gratitude of Unser Hafen,2015-01-03
 10463,Queen's Cypher [Magge],2017-04-29
 10463,Cordon of Honor of Caerthe,2021-08-21
@@ -5241,10 +5241,10 @@ PersonID,Award,Date
 11708,Star of the Desert,2014-07-19
 11708,Crimson Mace of Twin Moons,2017-06-10
 11708,Award of Arms,2010-05-22
-11708,King's Sigil [],2011-05-07
-11708,King's Sigil [],2014-05-03
-11708,Queen's Cypher of Atenveldt [],2014-05-03
-11708,King's Sigil [],2017-11-04
+11708,King's Sigil,2011-05-07
+11708,King's Sigil,2014-05-03
+11708,Queen's Cypher of Atenveldt,2014-05-03
+11708,King's Sigil,2017-11-04
 10663,KSCA -- Outlands,2017-09-03
 10663,Iron Hart,2015-02-27
 10663,Stag's Blood,2013-03-01
@@ -5270,7 +5270,7 @@ PersonID,Award,Date
 11815,Award of Arms,2003-08-16
 11815,Augmentation of Arms,2017-09-23
 11815,Augmentation of Arms,2018-05-05
-11815,Queen's Cypher of Atenveldt [],2018-11-03
+11815,Queen's Cypher of Atenveldt,2018-11-03
 11815,Royal Vanguard (Middle),2021-09-25
 2048,KSCA -- Outlands,2018-01-06
 2048,Flower,2015-03-28
@@ -5341,15 +5341,15 @@ PersonID,Award,Date
 11682,Arch of Caer Galen,2019-12-07
 11682,Arch of Caer Galen,2022-12-10
 11682,Award of Arms,2009-09-28
-11682,Queen's Chalice [],2004-02-01
-11682,Queen's Endorsement of Distinction [],2016-07-09
+11682,Queen's Chalice,2004-02-01
+11682,Queen's Endorsement of Distinction,2016-07-09
 11682,Queen's Cypher [Martine],2019-11-09
 11682,Cordon Royal [Iohann],2019-11-09
 11682,Saint Cecily with the Cup,2021-12-04
 11682,Monkey of Caer Galen,2022-12-10
 11682,Book and Harp of Caer Galen,2023-12-16
 11682,Queen's Cypher [Ymanie],2024-01-20
-11682,Queen's Cypher [],2025-07-19
+11682,Queen's Cypher,2025-07-19
 10566,Laurel -- Outlands,2019-02-23
 10566,Stag,2015-09-05
 10566,Argent Fleece,2015-12-19
@@ -5413,7 +5413,7 @@ PersonID,Award,Date
 11414,Award of Arms,1996-10-20
 11414,Flame and Salamander,2002-06-22
 11414,Salamander,2002-06-22
-11414,King's Esteem of Merit [],2010-09-25
+11414,King's Esteem of Merit,2010-09-25
 11414,Flame of Bhakail,2011-05-22
 11414,Flame of Bhakail,2013-06-29
 11414,Fallen Snow,2017-09-01
@@ -5506,7 +5506,7 @@ PersonID,Award,Date
 10601,Golden Calon Swan,2009-10-17
 10601,Gilded Leaf of Caerthe,2016-01-02
 10601,Award of Arms,2002-03-09
-10601,Baroness' Order of Patronage of Three Rivers [],2010-11-04
+10601,Baroness' Order of Patronage of Three Rivers,2010-11-04
 10601,Dreamer's Cup,2020-01-05
 10601,Cordon of Honor of Caerthe,2021-08-21
 10462,KSCA -- Outlands,2022-06-04
@@ -5663,7 +5663,7 @@ PersonID,Award,Date
 11450,Astrum Australis of the Citadel,2018-01-06
 11450,Scorpion of al-Barran,2018-11-18
 11450,Award of Arms,2017-01-21
-11450,Baron's Keystone [],2019-04-13
+11450,Baron's Keystone,2019-04-13
 11450,Heart of the Scorpion of al-Barran,2021-12-18
 11450,Scorpion's Favor of al-Barran,2022-03-26
 11450,Light of al-Barran,2023-09-16
@@ -5815,8 +5815,8 @@ PersonID,Award,Date
 11926,Golden Ring of Unser Hafen,2024-05-05
 11926,Keepers of the Portcullis of Unser Hafen,2025-05-10
 11926,Award of Arms,2006-05-28
-11926,Queen's Rapier of Ansteorra [],2014-05-25
-11926,Queen’s Blade of Honor [],2015-11-14
+11926,Queen's Rapier of Ansteorra,2014-05-25
+11926,Queen’s Blade of Honor,2015-11-14
 2357,Laurel -- Outlands,2025-01-04
 2357,Flower,2019-04-13
 2357,Stag,2023-10-28
@@ -5896,7 +5896,7 @@ PersonID,Award,Date
 11830,Award of Arms,2017-01-07
 11830,Silver Cap,2019-03-31
 11830,Cypher of the Gratia Coronae,2021-01-02
-11830,Cordon Royal [],2025-07-19
+11830,Cordon Royal,2025-07-19
 11830,Queen's Cypher [Mariana],2025-07-19
 10978,Defense -- Outlands,2025-07-05
 10978,Courage,2023-02-04
@@ -5950,9 +5950,9 @@ PersonID,Award,Date
 759,Russian Thistle of al-Barran,1999-05-28
 759,Scorpion of al-Barran,2004-05-28
 759,Award of Arms,1989-09-02
-759,Forget-me-Not [],1991-01-12
-759,Forget-me-Not [],1992-07-11
-759,Forget-me-Not [],1996-01-13
+759,Forget-me-Not,1991-01-12
+759,Forget-me-Not,1992-07-11
+759,Forget-me-Not,1996-01-13
 759,Heart of the Scorpion of al-Barran,2008-09-20
 1735,Iris of Merit,1991-06-15
 1735,Sable Thistle,1988-09-10
@@ -5976,7 +5976,7 @@ PersonID,Award,Date
 10637,Arch of Caer Galen,2012-03-24
 10637,Award of Arms,1989-02-25
 10637,Territorial Baroness - Retired -- Forgotten Sea 2/8/1994-1/28/1995,1995-01-28
-10637,King's Favor [],1993-08-14
+10637,King's Favor,1993-08-14
 10715,Pearl,1992-10-31
 10715,Dragons Blood of Dragonsspine,2016-01-30
 10715,Award of Arms,1987-10-31
@@ -6008,7 +6008,7 @@ PersonID,Award,Date
 2698,Award of Arms,1992-06-06
 2698,Meridian Cross,1993-03-20
 2698,Argent Lance of Meridies,1993-11-06
-2698,Meridian Majesty [],1994-09-03
+2698,Meridian Majesty,1994-09-03
 2698,Burning Trumpet,1994-09-10
 2018,White Scarf of the Outlands,1995-04-22
 2018,Stag,2004-07-17
@@ -6153,7 +6153,7 @@ PersonID,Award,Date
 65,Treasured Jewels of Dragonsspine,2013-11-16
 65,Skipping Stone of Unser Hafen,2016-01-30
 1400,Maunche,1998-10-03
-1400,King's Cypher [],2001-04-21
+1400,King's Cypher,2001-04-21
 243,Flower,1998-10-10
 243,Argent Hart,1996-09-13
 243,Builders of the Portcullis of Unser Hafen,1995-07-22
@@ -6394,7 +6394,7 @@ PersonID,Award,Date
 10288,Silent Trumpet,1978-03-18
 10288,Award of Arms,1978-03-18
 10288,Eagle's Feather,1998-08-23
-10288,King's Award of Excellence [],2001-05-26
+10288,King's Award of Excellence,2001-05-26
 10288,Blasted Oak,2006-09-23
 733,Sharparrow,2001-05-27
 733,Flower,2002-07-20
@@ -6830,10 +6830,10 @@ PersonID,Award,Date
 10519,Wreath of Valor,2002-06-22
 10519,Quodlibet,2002-09-14
 10519,Gryphon's Heart of Artemisia,2003-04-26
-10519,King's Council of Artemisia [],2005-03-12
+10519,King's Council of Artemisia,2005-03-12
 10519,Quodlibet,2006-09-09
 10519,Queen's Confidence of Artemisia,2008-09-13
-10519,King's Council of Artemisia [],2008-09-13
+10519,King's Council of Artemisia,2008-09-13
 10519,Venerable Guard,2023-12-02
 81,Sharparrow,2005-05-29
 81,Golden Pheon,2005-01-15
@@ -7070,7 +7070,7 @@ PersonID,Award,Date
 11838,Award of Arms,2000-11-03
 11838,Wreath of Chivalry,2011-05-13
 11838,Sovereign's Letter of Endorsement,2012-09-28
-11838,Jeweled Ring [],2013-03-13
+11838,Jeweled Ring,2013-03-13
 11838,Ram's Heart,2001-02-02
 11838,Ram's Heart,2013-11-22
 1389,Stag,2008-07-05
@@ -7232,7 +7232,7 @@ PersonID,Award,Date
 2678,Award of Arms,1981-02-15
 2678,Venerable Guard,1995-01-14
 2678,St. Stephan of the Citadel,2009-01-10
-2678,Baron's Keystone [],2019-01-12
+2678,Baron's Keystone,2019-01-12
 2678,Baroness’s Chalice,2019-04-13
 10072,Courage,2010-02-13
 10072,White Scarf of the Outlands,2011-01-15
@@ -7981,7 +7981,7 @@ PersonID,Award,Date
 11547,Golden Reflection of Loch Salann,2016-12-10
 11547,Arch of Caer Galen,2021-12-04
 11547,Award of Arms,2012-09-29
-11547,King's Council of Artemisia [],2013-03-02
+11547,King's Council of Artemisia,2013-03-02
 11547,White Duck of Loch Salann,2014-12-13
 11547,Gryphon's Heart of Artemisia,2016-03-05
 11547,Gryphon's Heart of Artemisia,2018-03-10
@@ -8006,7 +8006,7 @@ PersonID,Award,Date
 11034,Iron Hart,2017-07-15
 11034,Crescent Sword,2009-04-19
 11034,Stag's Blood,2015-04-11
-11034,Queens Favor of Caid [],2010-11-06
+11034,Queens Favor of Caid,2010-11-06
 11034,Cordon Royal [Tam],2015-11-14
 11034,Mace of Aarquelle,2019-01-19
 11034,Crossed Swords of Caid,2013-05-18
@@ -8064,7 +8064,7 @@ PersonID,Award,Date
 11259,Legion of Gallantry of the Outlands,2017-09-02
 11259,Cordon Royal [Lief III],2017-11-11
 11259,Mace of Aarquelle,2019-04-27
-11259,Cordon Royal [],2019-05-04
+11259,Cordon Royal,2019-05-04
 10853,Stag,2018-07-07
 10853,Stag's Blood,2014-12-21
 10853,Argent Hart,2016-04-09
@@ -8136,7 +8136,7 @@ PersonID,Award,Date
 11054,Pilgrims of Saint Edrik,2017-06-18
 11054,Legion of Gallantry of the Outlands,2018-07-07
 11054,Baroness’s Chalice,2019-04-13
-11054,Baron's Keystone [],2019-04-13
+11054,Baron's Keystone,2019-04-13
 11054,Cordon Royal [Jaxarticus III],2023-01-14
 2120,Flower,2019-01-12
 2120,Stag's Blood,1994-09-03
@@ -8242,8 +8242,8 @@ PersonID,Award,Date
 10616,Award of Arms,2014-12-20
 10616,Promise of the Outlands,2011-05-28
 10616,Scorpion's Favor of al-Barran,2011-09-24
-10616,Queen's Cypher [],2018-11-10
-10616,Queen's Cypher [],2019-05-04
+10616,Queen's Cypher,2018-11-10
+10616,Queen's Cypher,2019-05-04
 10356,Vangard,2020-02-22
 10356,Stag's Blood,2015-02-28
 10356,Hammer of al-Barran,2020-02-22
@@ -8253,7 +8253,7 @@ PersonID,Award,Date
 11937,Sable Talon,2015-09-19
 11937,Silver Tyne,2024-10-05
 11937,Award of Arms,2013-02-16
-11937,Queen's Rapier of Ansteorra [],2021-06-12
+11937,Queen's Rapier of Ansteorra,2021-06-12
 11937,Ragnar's Hammer,2025-07-19
 10428,White Scarf of the Outlands,2021-08-21
 10428,Silver Tyne,2010-12-03
@@ -8300,7 +8300,7 @@ PersonID,Award,Date
 11262,Award of Arms,2016-06-05
 11262,Queen's Cypher [Danielle],2016-11-05
 11262,Cordon Royal [Lief III],2017-11-11
-11262,Cordon Royal [],2018-11-10
+11262,Cordon Royal,2018-11-10
 11262,Sun and Mountain of Aarquelle,2018-11-29
 11262,Queen's Cypher [Slaine],2019-05-04
 11262,Augmentation of Arms,2022-01-15
@@ -8435,7 +8435,7 @@ PersonID,Award,Date
 10089,Astrum Australis of the Citadel,2018-01-06
 10089,Award of Arms,2007-12-15
 10089,Antares Kano of al-Barran,2006-05-28
-10089,Baron's Keystone [],2019-04-13
+10089,Baron's Keystone,2019-04-13
 10089,Scorpion's Spoon of al-Barran,2019-09-21
 11672,Golden Lance,2023-06-30
 10505,Stag,2023-07-22
@@ -8693,8 +8693,8 @@ PersonID,Award,Date
 1390,Baroness of the Court -- Outlands,1992-04-04
 1390,Argent Comet of Meridies,1993-06-26
 1390,Award of Arms,1987-01-10
-1390,Meridian Majesty [],1993-06-26
-1390,Sovereign's Pleasure [],2000-09-09
+1390,Meridian Majesty,1993-06-26
+1390,Sovereign's Pleasure,2000-09-09
 2540,Grant of Arms,1989-04-08
 2540,Orden Des Lindquistringes,1997-10-10
 2540,Panache,1999-07-08
@@ -8849,9 +8849,9 @@ PersonID,Award,Date
 10731,Grant of Arms,2007-05-26
 10731,Scorpion of al-Barran,2012-10-06
 10731,Pharos of Caer Mear,2004-12-11
-10731,Baron's Award of Excellence of Caer Mear [],2006-04-22
+10731,Baron's Award of Excellence of Caer Mear,2006-04-22
 10731,La Bris de Mer of Caer Mear,2007-09-22
-10731,Undine [],2008-03-29
+10731,Undine,2008-03-29
 10731,Antares Kano of al-Barran,2012-03-17
 1929,Grant of Arms,2009-06-27
 1929,Stag's Heart,2005-10-08
@@ -8923,7 +8923,7 @@ PersonID,Award,Date
 11322,Flower of the Desert,2014-02-01
 11322,Golden Columbine of Unser Hafen,2017-10-07
 11322,Award of Arms,2012-06-09
-11322,Queen's Cypher of Atenveldt [],2012-11-03
+11322,Queen's Cypher of Atenveldt,2012-11-03
 11322,Roots of Granite Mountain,2014-01-25
 11322,Noble's Gratitude of Unser Hafen,2017-02-04
 11322,Harmonia of Unser Hafen,2018-09-01
@@ -9031,7 +9031,7 @@ PersonID,Award,Date
 10894,Astrum Australis of the Citadel,2015-03-28
 10894,Award of Arms,2013-11-09
 10894,Baroness’s Chalice,2019-04-13
-10894,Baron's Keystone [],2019-04-13
+10894,Baron's Keystone,2019-04-13
 1855,Fleur de Soleil,1984-01-07
 1855,Gilded Leaf of Caerthe,1980-01-05
 1855,Aspen of Caerthe,1988-10-02
@@ -9294,7 +9294,7 @@ PersonID,Award,Date
 2309,Award of Arms,1994-10-02
 11031,Golden Pillar of Artemisia,1998-10-03
 11031,Baron of the Court -- Artemisia,1999-10-09
-11031,Gryphon's Heart of the Principality of Artemisia* [],1997-07-12
+11031,Gryphon's Heart of the Principality of Artemisia*,1997-07-12
 11031,Award of Arms,1993-05-30
 11031,Gryphon's Heart of Artemisia,1999-06-19
 1031,Stag's Heart,1999-01-09
@@ -9351,7 +9351,7 @@ PersonID,Award,Date
 11295,Builders of the Portcullis of Unser Hafen,2019-06-29
 11295,Award of Arms,1994-05-22
 11295,Caltrop,1992-12-06
-11295,Princess' Riband of Oertha [],1994-07-24
+11295,Princess' Riband of Oertha,1994-07-24
 11295,Diamond Willow,1997-04-26
 11295,Glove,2003-01-18
 11295,Stonemason of Unser Hafen,2019-01-12
@@ -9478,7 +9478,7 @@ PersonID,Award,Date
 10983,Builders of the Portcullis of Unser Hafen,2015-10-24
 10983,Golden Ring of Unser Hafen,2017-02-04
 10983,Amethyst Chalice of Arn Hold,2001-12-31
-10983,King's Council of Artemisia [],2002-03-09
+10983,King's Council of Artemisia,2002-03-09
 10983,Universitatus Trivium of Arn Hold,2002-12-31
 202,Trefoil,2002-04-13
 202,Award of Arms,1999-09-25
@@ -9584,7 +9584,7 @@ PersonID,Award,Date
 1489,Argent Hart,2003-07-04
 1489,Silver Tyne,2006-07-01
 1489,Award of Arms,2002-02-23
-1489,Queen's Cypher [],2006-10-21
+1489,Queen's Cypher,2006-10-21
 2322,Argent Hart,2003-07-04
 2322,Award of Arms,2002-02-23
 2420,Stag's Heart,2003-07-04
@@ -9738,8 +9738,8 @@ PersonID,Award,Date
 10239,Coral Branch,2005-09-17
 10239,Award of Arms,2002-11-16
 10239,Onore del Ponte d’Argento,2003-11-08
-10239,Undine [],2004-04-03
-10239,Undine [],2005-09-17
+10239,Undine,2004-04-03
+10239,Undine,2005-09-17
 432,Stag's Blood,2005-09-17
 432,Hammer of al-Barran,2002-02-16
 432,Award of Arms,2000-12-16
@@ -9906,34 +9906,34 @@ PersonID,Award,Date
 11226,Coil of Esteem,2002-07-13
 11226,Corolla Aulica,2003-06-21
 11226,Oak Tree of Service,2003-06-28
-11226,Queen's Treasure of the West [],2003-08-23
-11226,Princess' Favor of the Mists [],2003-11-08
-11226,Princess' Favor of the Mists [],2004-05-15
-11226,Queen's Treasure of the West [],2004-06-13
+11226,Queen's Treasure of the West,2003-08-23
+11226,Princess' Favor of the Mists,2003-11-08
+11226,Princess' Favor of the Mists,2004-05-15
+11226,Queen's Treasure of the West,2004-06-13
 11226,Corolla Vitae,2005-05-14
-11226,Queen's Treasure of the West [],2006-08-26
+11226,Queen's Treasure of the West,2006-08-26
 11226,Silver Nib,2007-03-24
-11226,Queen's Treasure of the West [],2007-06-23
+11226,Queen's Treasure of the West,2007-06-23
 11226,Crown's Favor (West),2009-01-03
 11226,Crown's Favor (West),2009-03-21
-11226,Queen's Treasure of the West [],2009-03-21
+11226,Queen's Treasure of the West,2009-03-21
 11226,Scutiferus Cynaguae,2009-07-11
-11226,Queen's Treasure of the West [],2010-01-09
-11226,Queen's Treasure of the West [],2010-05-01
+11226,Queen's Treasure of the West,2010-01-09
+11226,Queen's Treasure of the West,2010-05-01
 11226,Melan Pteron Cynagua,2010-05-29
-11226,Queen's Treasure of the West [],2010-08-28
-11226,Queen's Treasure of the West [],2011-01-29
+11226,Queen's Treasure of the West,2010-08-28
+11226,Queen's Treasure of the West,2011-01-29
 11226,Wreath of Athena,2011-03-19
 11226,Black Wing,2011-04-16
 11226,Friendly Castle,2011-11-12
 11226,Pearl of the Court,2012-01-28
 11226,La Courtesia,2012-06-02
-11226,Prince's Token [],2013-01-26
+11226,Prince's Token,2013-01-26
 11226,Cynaguan Quill (Copper),2013-01-26
 11226,Cynaguan Quill (Silver),2013-01-26
 11226,Wreath of Athena,2013-03-23
-11226,Heart of the Princess [],2013-07-13
-11226,Princess' Favor of the Mists [],2014-05-17
+11226,Heart of the Princess,2013-07-13
+11226,Princess' Favor of the Mists,2014-05-17
 10113,Stag's Heart,2007-03-31
 10113,Scorpion of al-Barran,2007-05-25
 10113,Award of Arms,2005-11-19
@@ -10056,7 +10056,7 @@ PersonID,Award,Date
 10602,Torse,2009-02-28
 10602,Iren Fyrd,2010-03-18
 10602,Award of Arms,2001-01-20
-10602,Queen's Rapier of Ansteorra [],2001-08-18
+10602,Queen's Rapier of Ansteorra,2001-08-18
 10694,Sable Comet,2009-04-25
 10694,Sable Crane,2009-06-20
 10694,Stag's Blood,2012-03-10
@@ -10085,7 +10085,7 @@ PersonID,Award,Date
 2686,Aspen of Caerthe,2004-01-03
 2686,Sable Lion of Caerthe,2007-05-19
 2686,Award of Arms,2002-09-27
-2686,Queen's Cypher [],2011-10-01
+2686,Queen's Cypher,2011-10-01
 10424,Stag's Heart,2009-08-15
 10424,Astrum Australis of the Citadel,2009-06-20
 2537,Argent Hart,2009-12-19
@@ -10306,7 +10306,7 @@ PersonID,Award,Date
 10491,Argent Hart,2012-08-31
 10491,Trefoil,2015-05-16
 10491,Award of Arms,2010-01-02
-10491,Queen's Cypher of Atenveldt [],2011-05-07
+10491,Queen's Cypher of Atenveldt,2011-05-07
 10491,Queen's Cypher [Astriðr III],2013-11-09
 10491,Queen's Cypher [Kathryn III],2015-10-03
 10801,Trefoil,2012-10-13
@@ -10537,7 +10537,7 @@ PersonID,Award,Date
 1502,Golden Paw of Fontaine,2015-04-11
 11091,Silver Tyne,2015-05-09
 11091,Award of Arms,2003-06-28
-11091,Queen's Rapier of Ansteorra [],2004-01-24
+11091,Queen's Rapier of Ansteorra,2004-01-24
 10898,Silver Tyne,2015-05-10
 10898,Saint Michael with the Harp of Caer Galen,2013-08-31
 10898,Saint Michael with the Harp of Caer Galen,2015-06-13
@@ -10712,7 +10712,7 @@ PersonID,Award,Date
 11072,Stag's Heart,2016-06-04
 11072,Award of Arms,2015-04-11
 11072,Queen's Cypher [Kathryn III],2015-10-03
-11072,Queen's Grace [],2016-04-23
+11072,Queen's Grace,2016-04-23
 11072,Queen's Cypher [Anna IV],2018-11-03
 11072,Sun and Mountain of Aarquelle,2019-01-19
 11072,Crossed Swords of Caid,2013-05-18
@@ -10916,10 +10916,10 @@ PersonID,Award,Date
 11707,l'Order du Coeur d'Ambre of Twin Moons,2018-06-16
 11707,Purple Clarion,2018-12-15
 11707,Award of Arms,2003-02-13
-11707,King's Sigil [],2014-05-03
-11707,Queen's Cypher of Atenveldt [],2014-05-03
-11707,King's Sigil [],2017-11-04
-11707,Baroness's Cygnet [],2017-12-09
+11707,King's Sigil,2014-05-03
+11707,Queen's Cypher of Atenveldt,2014-05-03
+11707,King's Sigil,2017-11-04
+11707,Baroness's Cygnet,2017-12-09
 11707,Queen's Cypher [Nerissa],2020-03-14
 11707,Cordon Royal [Béla VII],2020-03-14
 11707,Scorpion's Favor of al-Barran,2022-05-28
@@ -10930,7 +10930,7 @@ PersonID,Award,Date
 10596,Silver Dagger of al-Barran,2011-04-23
 11405,Stag's Blood,2018-05-26
 11405,Award of Arms,2017-01-21
-11405,Cordon Royal [],2018-11-10
+11405,Cordon Royal,2018-11-10
 11553,Torse,2018-05-27
 11365,Silver Tyne,2018-07-07
 11365,Sable Lion of Caerthe,2018-07-12
@@ -10955,7 +10955,7 @@ PersonID,Award,Date
 11358,Scorpion of al-Barran,2021-11-21
 11358,Award of Arms,2017-01-21
 11358,Award of Arms,2017-11-19
-11358,Baron's Keystone [],2019-04-13
+11358,Baron's Keystone,2019-04-13
 11358,Augmentation of Arms,2022-01-15
 11416,Silver Tyne,2018-08-18
 11416,Stag's Heart,2023-05-06
@@ -11023,7 +11023,7 @@ PersonID,Award,Date
 11100,Trefoil,2018-11-10
 11100,Argent Hart,2019-09-21
 11100,Award of Arms,2015-05-24
-11100,Baron's Keystone [],2019-04-13
+11100,Baron's Keystone,2019-04-13
 1748,Trefoil,2018-11-10
 1748,Scorpion of al-Barran,2016-05-28
 1748,Award of Arms,2001-05-26
@@ -11038,7 +11038,7 @@ PersonID,Award,Date
 11447,Astrum Australis of the Citadel,2020-01-18
 11447,Award of Arms,2018-01-06
 11447,Seeker of the Grail,2017-10-07
-11447,Baron's Keystone [],2023-03-04
+11447,Baron's Keystone,2023-03-04
 1853,Stag's Heart,2019-01-12
 1853,Astrum Australis of the Citadel,1998-01-10
 1853,Award of Arms,1994-01-15
@@ -11490,7 +11490,7 @@ PersonID,Award,Date
 11773,Flos Australis of the Citadel,2023-03-04
 11773,Award of Arms,2022-01-15
 11773,Seeker of the Grail,2022-08-29
-11773,Baron's Keystone [],2023-03-04
+11773,Baron's Keystone,2023-03-04
 12047,Trefoil,2025-02-08
 11384,Trefoil,2025-02-08
 11384,Award of Arms,2013-04-06
@@ -11544,16 +11544,16 @@ PersonID,Award,Date
 1650,Fanged Wolf*,1991-09-21
 1650,Award of Arms,1990-06-02
 1650,Guardians of Atenveldt,1992-06-20
-2237,Gryphon's Heart of the Principality of Artemisia* [],1994-01-01
+2237,Gryphon's Heart of the Principality of Artemisia*,1994-01-01
 2237,Award of Arms,1994-07-09
 11329,Esprit de Soleil*,1995-09-23
 11329,Purple Clarion,1995-07-22
 11329,Azure Chalice,1998-06-13
 11329,Gilded Leaf of Caerthe,2018-02-03
 11329,Award of Arms,1995-06-03
-11329,Baroness's Cygnet [],1995-06-13
-11329,Baroness's Cygnet [],2005-05-14
-11021,Gryphon's Heart of the Principality of Artemisia* [],1997-01-11
+11329,Baroness's Cygnet,1995-06-13
+11329,Baroness's Cygnet,2005-05-14
+11021,Gryphon's Heart of the Principality of Artemisia*,1997-01-11
 11021,Award of Arms,1996-02-24
 11021,Gryphon's Heart of Artemisia,2001-10-27
 10432,Northern Cross - Principality of Northshield*,2000-11-11
@@ -11596,7 +11596,7 @@ PersonID,Award,Date
 607,Gilded Leaf of Caerthe,1985-01-05
 607,Aspen of Caerthe,1987-01-03
 607,Award of Arms,1983-08-13
-607,Queen's Cypher of Atenveldt [],1985-04-20
+607,Queen's Cypher of Atenveldt,1985-04-20
 2304,Aspen of Caerthe,1985-01-05
 2304,Gilded Leaf of Caerthe,1990-11-17
 2304,Award of Arms,1981-08-08
@@ -12274,7 +12274,7 @@ PersonID,Award,Date
 11869,Astrum Australis of the Citadel,2023-03-04
 11869,Thermopylae of the Citadel,2023-10-14
 11869,Award of Arms,2023-03-04
-11869,Baron's Keystone [],2023-03-04
+11869,Baron's Keystone,2023-03-04
 11659,Keepers of the Waters of Fontaine,2023-04-23
 11659,Award of Arms,2019-08-31
 11659,Baron's Thistle of Fontaine,2023-04-23
@@ -12366,9 +12366,9 @@ PersonID,Award,Date
 436,Award of Arms,1989-01-07
 923,Award of Arms,1989-04-01
 10967,Award of Arms,1990-01-06
-10967,Queen's Cypher of the West [],1990-04-28
+10967,Queen's Cypher of the West,1990-04-28
 10967,Scutiferus Cynaguae,1990-11-03
-10967,Queen's Cypher of the West [],1991-04-28
+10967,Queen's Cypher of the West,1991-04-28
 2508,Award of Arms,1990-02-10
 2765,Award of Arms,1990-07-14
 10070,Award of Arms,1990-10-27
@@ -12506,7 +12506,7 @@ PersonID,Award,Date
 2654,Award of Arms,2000-10-14
 681,Award of Arms,2000-10-21
 10604,Award of Arms,2000-10-28
-10604,Queen's Personal Recognition of Caid [],2001-05-12
+10604,Queen's Personal Recognition of Caid,2001-05-12
 479,Award of Arms,2000-11-04
 105,Award of Arms,2000-12-16
 1918,Award of Arms,2001-02-03
@@ -12522,7 +12522,7 @@ PersonID,Award,Date
 508,Award of Arms,2001-05-27
 2091,Award of Arms,2001-05-27
 10441,Award of Arms,2001-06-23
-10441,Queen's Cypher of the West [],2002-01-05
+10441,Queen's Cypher of the West,2002-01-05
 10441,Princess' Token of Cynagua,2002-07-13
 818,Award of Arms,2001-09-08
 739,Award of Arms,2001-11-30
@@ -12652,7 +12652,7 @@ PersonID,Award,Date
 599,Award of Arms,2004-08-07
 599,Gentle Dragon,2004-01-31
 599,Fellowship of the Boar of Tir Ysgithr - Azure,2006-02-01
-599,Queen's Cypher of Atenveldt [],2006-05-06
+599,Queen's Cypher of Atenveldt,2006-05-06
 500,Award of Arms,2004-09-04
 905,Award of Arms,2004-09-04
 1909,Award of Arms,2004-09-04
@@ -12933,11 +12933,11 @@ PersonID,Award,Date
 11471,Mace of Aarquelle,2018-11-29
 10936,Award of Arms,2014-04-12
 11442,Award of Arms,2014-04-12
-11442,Queen's Treasure of the West [],2014-08-23
+11442,Queen's Treasure of the West,2014-08-23
 11442,Saltator de Nebula,2016-05-21
-11442,Queen's Treasure of the West [],2016-08-27
-11442,Princess' Favor of the Mists [],2016-11-05
-11442,Queen's Cypher of the West [],2017-01-07
+11442,Queen's Treasure of the West,2016-08-27
+11442,Princess' Favor of the Mists,2016-11-05
+11442,Queen's Cypher of the West,2017-01-07
 11035,Award of Arms,2014-05-10
 10816,Award of Arms,2014-05-24
 10816,Antares Kano of al-Barran,2012-12-15
@@ -13489,7 +13489,7 @@ PersonID,Award,Date
 11571,Seeker of the Grail,2019-01-12
 11575,Sun and Mountain of Aarquelle,2019-01-19
 11606,Lux Australis of the Citadel,2019-02-03
-11603,Baron's Keystone [],2019-04-13
+11603,Baron's Keystone,2019-04-13
 11603,Courier of Radiance,2025-01-18
 11607,Promise of the Outlands,2019-04-13
 11607,Desert Fawn of al-Barran,2019-11-24

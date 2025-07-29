@@ -17,6 +17,9 @@ def clean_award_name(award_name, kingdoms):
         award_name = re.sub(duplicate_pattern1, kingdom, award_name)
         award_name = re.sub(duplicate_pattern2, kingdom, award_name)
     
+    # Remove square brackets and strip whitespace
+    award_name = re.sub(r'\[\]', '', award_name)
+    
     return award_name.strip()
 
 
@@ -77,10 +80,55 @@ def parse_html_file(input_file, output_file="outputs/awards.csv"):
     print(f"Extracted {len(data)} award records to {output_file}")
 
 
+def filter_peerages(input_file="outputs/awards.csv", output_file="outputs/peerages.csv"):
+    """Filter awards CSV to only include SCA peerages and output to separate file"""
+    
+    # Load peerage patterns from peerages.txt
+    peerage_patterns = []
+    try:
+        with open('inputs/peerages.txt', 'r', encoding='utf-8') as f:
+            peerage_patterns = [line.strip().lower() for line in f.readlines() if line.strip()]
+    except FileNotFoundError:
+        print("Error: peerages.txt not found")
+        return
+    
+    # Read awards CSV and filter for peerages
+    peerage_data = []
+    try:
+        with open(input_file, 'r', encoding='utf-8') as f:
+            reader = csv.reader(f)
+            header = next(reader)  # Skip header
+            
+            for row in reader:
+                if len(row) >= 3:
+                    person_id, award, date = row[0], row[1], row[2]
+                    award_lower = award.lower()
+                    
+                    # Check if award matches any peerage pattern
+                    for pattern in peerage_patterns:
+                        if pattern in award_lower:
+                            peerage_data.append([person_id, award, date])
+                            break
+    
+    except FileNotFoundError:
+        print(f"Error: {input_file} not found")
+        return
+    
+    # Write filtered data to output file
+    with open(output_file, 'w', newline='', encoding='utf-8') as f:
+        writer = csv.writer(f)
+        writer.writerow(['PersonID', 'Award', 'Date'])
+        writer.writerows(peerage_data)
+    
+    print(f"Filtered {len(peerage_data)} peerage records to {output_file}")
+    return peerage_data
+
+
 if __name__ == '__main__':
     if len(sys.argv) != 2:
         print("Usage: python awards.py <input_file>")
         sys.exit(1)
     
     input_file = sys.argv[1]
-    parse_html_file(input_file)
+    # parse_html_file(input_file)
+    filter_peerages()
