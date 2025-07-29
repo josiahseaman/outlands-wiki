@@ -106,7 +106,14 @@ def filter_peerages(input_file="outputs/awards.csv", output_file="outputs/peerag
                     
                     # Check if award matches any peerage pattern
                     for pattern in peerage_patterns:
-                        if pattern in award_lower:
+                        # Use word boundaries for more precise matching
+                        if pattern == "count" or pattern == "countess":
+                            # Match only when Count/Countess appears as whole word
+                            import re
+                            if re.search(r'\b' + re.escape(pattern.lower()) + r'\b', award_lower):
+                                peerage_data.append([person_id, award, date])
+                                break
+                        elif pattern in award_lower:
                             peerage_data.append([person_id, award, date])
                             break
     

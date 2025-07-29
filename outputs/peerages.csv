@@ -1,4 +1,5 @@
 PersonID,Award,Date
+2401,KSCA -- East,2016-10-01
 11828,Countess -- Atlantia,1993-09-04
 11828,Laurel -- Atlantia,1994-05-29
 1620,Duchess,1980-01-05
@@ -7,34 +8,35 @@ PersonID,Award,Date
 1620,Laurel,1998-02-14
 112,Duke,1981-12-05
 112,Count,1976-10-09
+112,KSCA,1974-05-18
 112,Laurel,1975-10-04
-112,Knights Pensioners of the Venerable Guard,2001-08-04
 2351,Duchess,1981-12-05
 2351,Countess,1976-10-09
 2351,Laurel,1982-03-28
 617,Duke,1983-12-03
 617,Count,1980-05-03
-617,Viscount,1979-12-01
+617,KSCA,1977-07-30
 617,Pelican,1986-06-14
 287,Duke,1989-05-06
 287,Count,1987-11-07
+287,KSCA,1987-02-15
 287,Pelican,1996-05-26
-287,Knights Pensioners of the Venerable Guard,2013-08-31
 373,Duchess,1989-05-06
 373,Countess,1987-11-07
 373,Laurel,1992-10-04
 1420,Duke,1989-11-04
 1420,Count,1987-05-30
-1420,Viscount,1986-06-14
+1420,KSCA,1988-05-30
 10878,Duke,1991-01-26
 10878,Count -- Ansteorra,1990-01-27
+10878,KSCA -- Ansteorra,1989-05-28
 10878,Pelican -- Ansteorra,2003-10-04
-10878,Knights of the Sable Garland,1998-05-23
 1388,Duchess,1993-05-01
 1388,Countess,1992-05-02
 1388,Laurel,1986-08-23
 709,Duke,1994-05-07
 709,Count,1992-11-07
+709,KSCA,1995-02-19
 339,Duchess,1994-11-05
 339,Countess,1990-11-03
 339,Pelican,2003-11-08
@@ -44,24 +46,31 @@ PersonID,Award,Date
 920,Laurel,2003-03-08
 1271,Duke -- O:O:O,1998-11-14
 1271,Count,1995-11-11
+1271,KSCA,1996-02-17
 1271,Pelican,2003-05-24
 1271,Laurel -- Outlands,2025-07-04
-1271,Knights Pensioners of the Venerable Guard,2019-07-13
 1708,Duchess,1998-11-14
 1708,Countess,1995-11-11
 1708,Pelican,2000-02-19
+1708,KSCA -- Outlands,2012-03-31
 1591,Duke,2001-11-10
 1591,Count,2000-11-11
+1591,KSCA,2004-07-18
 1716,Duke,2002-05-11
 1716,Count,1999-05-08
+1716,KSCA,1999-05-29
 1716,Laurel -- Outlands,2012-01-07
 1815,Duke -- Calontir,2002-10-12
 1815,Count,2000-05-13
+1815,KSCA,1999-05-08
 11840,Duchess -- Ansteorra,2004-07-10
 11840,Countess -- Ansteorra,2003-07-12
 11840,Pelican -- Ansteorra,2010-05-15
+11840,Defense -- Ansteorra,2018-02-03
 11839,Duke -- Ansteorra,2004-07-10
 11839,Count -- Ansteorra,2003-07-12
+11839,KSCA -- Ansteorra,1999-11-20
+11839,Defense -- Ansteorra,2016-07-09
 490,Duchess,2004-11-13
 490,Countess,2002-05-11
 490,Pelican -- Outlands,2006-07-29
@@ -70,15 +79,18 @@ PersonID,Award,Date
 1294,Countess,1996-11-09
 364,Duke -- O:O:O:O:O:O:O,2006-11-11
 364,Count,2002-11-09
+364,KSCA -- Outlands,2001-09-09
 364,Pelican -- Outlands,2019-05-04
 10034,Duke -- O:O:O:O,2009-05-09
 10034,Count -- Outlands,2008-05-10
+10034,KSCA -- Outlands,2011-12-17
 10283,Duchess,2010-11-13
 10283,Countess -- Outlands,2009-05-09
 304,Duchess -- O:O:O,2011-05-14
 304,Countess -- Outlands,2008-11-08
 400,Duke -- O:O:O,2011-05-14
 400,Count -- Outlands,2008-11-08
+400,KSCA -- Outlands,2009-02-13
 400,Pelican -- Outlands,2012-09-01
 228,Duchess -- O:O:O:O,2011-11-12
 228,Countess -- Outlands,2010-05-08
@@ -87,23 +99,25 @@ PersonID,Award,Date
 10706,Duchess -- A:O,2014-11-08
 10706,Countess -- Atenveldt,2009-05-02
 10706,Laurel -- Atenveldt,2005-01-22
-10706,Fellowship of the Boar of Tir Ysgithr - Counter-Ermine,2010-03-20
 10555,Duke -- A:O,2014-11-08
 10555,Count -- Atenveldt,2009-05-02
+10555,KSCA -- Atenveldt,2005-02-20
 742,Duke -- O:O:O,2018-05-05
 742,Count,2003-05-10
-742,Knights Pensioners of the Venerable Guard,2019-12-14
+742,KSCA,1995-07-08
 1270,Duke -- O:O,2019-05-03
 1270,Count -- Outlands,2006-05-13
-1270,Knights Pensioners of the Venerable Guard,2019-12-14
+1270,KSCA,1995-07-08
 2419,Duchess -- O:O,2019-05-03
 2419,Countess -- Outlands,2008-05-10
 2419,Pelican -- OUTLANDS,2011-07-02
+2419,KSCA -- Outlands,2014-03-01
 230,Duchess -- Outlands,2023-01-14
 230,Countess -- Outlands,2018-05-05
 230,Pelican -- Outlands,2012-01-28
 1939,Duke -- Outlands,2024-01-20
 1939,Count -- Outlands,2007-11-10
+1939,KSCA -- Outlands,2006-07-15
 11807,Duchess -- Atenveldt : Outlands,2025-07-19
 11807,Countess -- Atenveldt,2005-05-07
 11807,Laurel -- Atenveldt,2010-10-02
@@ -111,27 +125,26 @@ PersonID,Award,Date
 929,Countess,1977-12-17
 929,Laurel,1980-12-07
 2590,Count,1977-12-17
-2590,Knights Pensioners of the Venerable Guard,2003-08-02
+2590,KSCA,1972-08-19
 1055,Count,1984-12-01
 1055,Pelican,1982-05-29
-1055,Knights Pensioners of the Venerable Guard,2019-07-13
 2189,Countess,1984-12-01
 2189,Laurel,1981-09-12
 2189,Pelican -- Outlands,2024-01-06
 1897,Count,1985-06-01
+1897,KSCA,1977-05-29
 1897,Pelican -- Atlantia,2006-01-07
 1897,Laurel -- Outlands,2016-12-10
+1897,Mark -- Outlands,2025-07-05
 2525,Countess,1985-06-01
 43,Countess,1986-11-01
-43,Viscountess,1981-01-17
 43,Pelican,1979-11-24
 43,Laurel,1984-05-27
 1195,Count,1986-11-01
-1195,Viscount,1977-12-17
 1195,Pelican,1984-10-06
 1195,Laurel -- OUTLANDS,2006-12-16
-1195,Knights Pensioners of the Venerable Guard,2006-05-27
 1223,Count,1988-04-09
+1223,KSCA,1986-11-01
 705,Countess,1988-11-05
 705,Pelican,1991-09-21
 1616,Countess,1989-11-04
@@ -142,43 +155,50 @@ PersonID,Award,Date
 1463,Countess,1994-09-10
 10431,Countess -- Atlantia,1995-04-01
 10384,Count -- Atlantia,1995-04-01
+10384,KSCA -- Atlantia,1990-01-06
 10384,Laurel -- Atlantia,1996-01-06
 2630,Count,1995-05-13
+2630,KSCA,1993-04-03
 11836,Count -- West,1996-01-06
-11836,Wreath of Chivalry,1992-10-03
-11836,Wreath of Chivalry,1994-10-01
+11836,KSCA -- West,1995-01-07
 234,Countess,1998-05-09
 234,Pelican,2000-04-15
 1443,Count,1998-05-09
+1443,KSCA,1996-12-07
 71,Countess,2000-05-13
 71,Pelican,2003-10-18
 71,Laurel -- Outlands,2013-08-31
 560,Count,2001-05-12
+560,KSCA,2000-02-20
 2641,Countess,2001-05-12
 10679,Count -- Atenveldt,2001-11-03
+10679,KSCA -- Atenveldt,2000-07-30
 930,Countess,2002-11-09
 930,Pelican,1995-01-07
 2242,Countess,2003-11-08
 2242,Pelican,1996-07-21
 1160,Count,2004-11-13
 1160,Pelican,1987-05-23
-1160,Knights Pensioners of the Venerable Guard,2015-03-14
+1160,KSCA,1993-02-14
 510,Countess -- Outlands,2006-05-13
 631,Countess -- Outlands,2006-11-11
 631,Pelican,2002-11-09
 11022,Count -- Artemisia,2008-03-08
-11022,Viscount -- Artemisia,1997-07-12
+11022,KSCA -- Artemisia,1991-10-12
 11022,Pelican -- Artemisia,1996-08-16
 2285,Countess -- Outlands,2009-11-14
 11705,Countess -- Drachenwald,2010-01-09
 11705,Laurel -- Drachenwald,2006-08-25
 820,Countess -- Outlands,2012-11-10
 10134,Count -- Outlands,2012-11-10
+10134,KSCA -- Atenveldt,1992-07-19
 10882,Countess -- Outlands,2015-05-09
 10882,Laurel -- Outlands,2021-12-18
 11063,Countess --,2015-11-14
 2486,Count -- Outlands,2015-11-14
+2486,KSCA -- Outlands,2012-04-07
 11439,Count -- Atenveldt,2016-05-07
+11439,KSCA -- Atenveldt,1998-02-14
 11439,Pelican -- Atenveldt,2001-05-05
 11439,Laurel -- Atenveldt,2014-05-03
 11438,Countess -- Atenveldt,2016-05-07
@@ -187,113 +207,130 @@ PersonID,Award,Date
 10669,Countess -- Outlands,2016-11-05
 10669,Laurel -- Outlands,2024-01-06
 2737,Count -- Outlands,2016-11-05
+2737,KSCA -- Outlands,2014-08-30
 10062,Countess -- Outlands,2017-05-06
 10062,Pelican -- Outlands,2016-09-03
 2208,Count -- Outlands,2017-05-06
+2208,KSCA -- Outlands,2010-03-19
 2208,Pelican -- the Outlands,2015-09-04
 198,Countess -- Outlands,2017-11-11
 198,Laurel -- Outlands,2009-09-12
 198,Pelican -- Outlands,2016-02-26
 11219,Count -- Outlands,2019-11-09
+11219,KSCA -- Outlands,2017-09-02
 11219,Laurel -- Outlands,2024-01-20
 11240,Countess -- Outlands,2019-11-09
 11347,Countess -- Outlands,2022-01-15
+11347,Defense -- Middle,2016-08-12
 10324,Count -- Outlands,2022-07-09
+10324,KSCA -- Outlands,2012-09-01
 10323,Countess -- Outlands,2022-07-09
+10323,KSCA -- Outlands,2021-12-18
 1394,Count -- Outlands,2023-07-22
+1394,KSCA -- Outlands,2013-03-01
 10501,Countess -- Outlands,2023-07-22
 10501,Laurel -- Outlands,2016-09-03
 2510,Countess -- Outlands,2024-01-20
 2510,Pelican -- Atenveldt,2001-09-02
 11408,Countess -- Outlands,2025-01-18
+11408,KSCA -- Outlands,2018-02-24
 10131,Count -- Outlands,2025-01-18
+10131,Defense -- Outlands,2016-03-17
 2753,Count -- Outlands,2025-07-19
-1669,Viscountess,1978-07-08
+2753,KSCA,2005-02-18
 1669,Pelican,1993-03-20
-362,Viscountess,1980-01-19
 362,Pelican,1981-10-18
 362,Laurel,1987-05-24
-2440,Viscount,1982-01-23
+2440,KSCA,1979-12-15
 2440,Pelican,1985-02-16
 2440,Laurel,1987-10-12
-2440,Knights Pensioners of the Venerable Guard,2008-12-20
-895,Viscount,1984-01-21
-376,Viscount,1985-12-14
+895,KSCA,1981-11-22
+376,KSCA,1989-02-19
 376,Pelican -- Outlands,2007-12-15
-341,Viscountess,1989-03-18
 341,Pelican,1999-01-09
 341,Laurel -- Outlands,2006-03-04
-795,Viscount,1992-05-16
-10567,Viscount -- Northshield,1996-11-09
+795,KSCA,1998-01-04
+10567,KSCA -- Middle,1995-01-07
 10567,Laurel -- Middle,1995-03-04
-11023,Viscountess -- Artemisia,1997-07-12
 11023,Pelican -- Atenveldt,1992-10-10
 11023,Laurel -- Atenveldt,1996-10-12
-11884,Viscount -- Cynagua,1997-07-12
-10046,Viscountess -- Mists,2001-11-10
-10046,Dames de la Mer of the Mists,2001-11-10
-10337,Viscount -- Mists,2001-11-10
-10337,Wreath of Chivalry,1997-05-25
-11428,Viscount -- Insulae Draconis,2010-12-04
-11429,Viscountess -- Insulae Draconis,2012-08-11
+11884,KSCA -- West,1995-06-19
+10337,KSCA -- West,1998-08-29
+11428,KSCA -- Drachenwald,2013-02-02
 11429,Pelican -- Drachenwald,2013-06-21
 10914,Laurel -- Outlands,2022-12-10
 2586,Laurel -- Outlands,2022-04-30
+10238,Defense -- Outlands,2022-01-15
 1415,Pelican,1992-04-05
 1415,Laurel,2004-01-17
 10386,Pelican -- Outlands,2023-01-07
 316,Pelican --,2023-09-30
+1144,KSCA -- Outlands,2015-01-17
 1144,Pelican --,2023-09-30
-1144,Knights Pensioners of the Venerable Guard,2012-02-04
+2134,KSCA,1975-05-24
 2134,Laurel,1978-02-19
 2134,Pelican,1978-11-05
-2134,Knights Pensioners of the Venerable Guard,2004-05-28
 10619,Pelican -- West,1976-07-04
 10480,Pelican -- Middle,1976-10-09
+335,KSCA,1979-05-27
 335,Pelican,1999-02-12
-335,Knights Pensioners of the Venerable Guard,2009-02-15
+1752,KSCA,1979-05-27
 711,Laurel,1980-01-05
 2264,Laurel,1980-05-26
 2219,Laurel,1981-06-20
 1538,Laurel,1982-03-27
-100,Knights Pensioners of the Venerable Guard,2012-02-04
+1357,KSCA,1982-08-22
+100,KSCA,1984-04-28
+204,KSCA,1984-05-28
+1413,KSCA,1984-05-28
 1413,Pelican,1995-11-12
+746,KSCA,1984-12-15
 746,Laurel,1995-07-30
 1772,Laurel -- Outlands,1985-06-01
 972,Pelican,1985-10-31
 972,Laurel,2002-02-02
+1614,KSCA,1986-02-16
 1614,Pelican -- Outlands,2015-09-05
-1614,Knights Pensioners of the Venerable Guard,2013-03-01
 2676,Laurel,1986-11-01
 2661,Laurel,1987-01-03
 2627,Pelican,1987-05-30
 2627,Laurel -- Outlands,2012-09-02
+294,KSCA,1987-08-23
 294,Pelican,1996-09-01
-294,Knights Pensioners of the Venerable Guard,2002-02-16
+764,KSCA,1987-10-12
 764,Pelican -- Outlands,2017-12-16
-764,Knights Pensioners of the Venerable Guard,2013-05-25
 1108,Laurel,1988-01-02
 887,Pelican,1989-01-14
+1579,KSCA,1989-02-19
 1579,Laurel,1991-06-16
 1579,Pelican,1994-12-17
 2056,Laurel,1989-05-28
+663,KSCA,1989-07-23
 663,Pelican,2004-04-03
 2172,Laurel,1989-08-05
 2172,Pelican,1992-10-17
+1545,KSCA,1989-09-17
 445,Pelican,1990-05-05
 445,Laurel,1993-12-11
+445,Defense -- Outlands,2022-10-01
 1330,Pelican,1990-06-17
 1919,Laurel,1990-10-06
 2225,Pelican,1990-11-03
 1026,Pelican,1990-12-15
 2396,Pelican,1991-03-17
 2396,Laurel -- Outlands,2016-02-06
-1176,Knights Pensioners of the Venerable Guard,2015-08-15
+1101,KSCA,1991-03-30
+1176,KSCA,1991-05-26
 761,Laurel,1991-06-29
 1127,Laurel,1991-10-26
+2584,KSCA,1992-10-04
+1674,KSCA,1992-11-07
 2313,Laurel,1992-12-12
 2475,Laurel,1993-10-02
+390,KSCA,1993-11-06
+611,KSCA,1994-02-18
 1597,Pelican,1994-02-19
+765,KSCA,1994-02-26
 765,Pelican,1998-05-09
 765,Laurel -- Outlands,2008-04-19
 1306,Pelican,1994-05-07
@@ -308,14 +345,15 @@ PersonID,Award,Date
 1680,Laurel,1999-10-30
 2589,Laurel,1995-03-11
 2177,Pelican,1995-04-08
+2177,KSCA -- (OUTLANDS,2000-09-10
 2177,Laurel,2004-08-07
-2177,Knights Pensioners of the Venerable Guard,2024-03-02
 572,Laurel,1995-05-13
 10141,Laurel -- Calontir,1995-06-03
 10141,Pelican -- Calontir,2004-09-11
 554,Pelican,1995-10-14
 554,Laurel -- Outlands,2018-03-10
 2675,Pelican,1995-11-11
+1714,KSCA,1995-11-19
 1739,Laurel,1996-02-18
 2551,Laurel,1996-05-11
 1864,Pelican,1996-08-03
@@ -326,71 +364,95 @@ PersonID,Award,Date
 10618,Laurel -- East,1996-10-05
 10618,Pelican -- East,1998-09-12
 2595,Laurel,1996-10-12
+2595,KSCA,1999-05-30
 2595,Pelican -- Outlands,2012-11-10
-2595,Knights Pensioners of the Venerable Guard,2018-02-24
 1260,Pelican,1996-10-26
+2364,KSCA,1997-01-04
 119,Pelican,1997-02-01
 119,Laurel -- Outlands,2014-01-04
 1715,Laurel,1997-02-01
 693,Laurel,1997-03-29
+132,KSCA,1997-04-12
+1835,KSCA -- Ansteorra,1997-04-27
 2533,Pelican,1997-05-03
 446,Pelican,1997-05-10
+2349,KSCA,1997-07-19
 2349,Pelican -- Outlands,2016-10-22
 907,Pelican,1997-10-25
 1820,Laurel,1997-10-25
 1820,Pelican -- Outlands,2011-12-10
+48,KSCA,1997-11-01
 48,Laurel -- Outlands,2016-02-26
 1634,Pelican,1998-02-14
 1634,Laurel -- Outlands,2007-04-14
 370,Pelican,1998-11-14
 370,Laurel,2004-07-10
+2121,KSCA,1999-02-13
 488,Laurel,1999-05-30
 2291,Laurel,1999-10-09
 14,Pelican,1999-12-18
 14,Laurel -- Outlands,2012-05-12
 1847,Laurel,2000-01-08
+399,KSCA -- Outlands,2000-02-18
 399,Laurel -- Outlands,2002-07-13
 482,Laurel,2000-04-08
 360,Laurel,2000-05-13
 10317,Laurel -- Atenveldt,2000-09-30
 762,Laurel,2000-11-04
 1447,Pelican,2000-11-11
+2301,KSCA,2001-02-17
+2122,KSCA,2001-02-18
 2122,Laurel -- Outlands,2011-09-10
-2122,Knights Pensioners of the Venerable Guard,2023-04-01
+2122,Mark -- Outlands,2025-07-05
 2511,Laurel,2001-04-07
 171,Pelican,2001-10-13
 1186,Laurel,2002-01-05
 25,Pelican,2002-02-16
 1284,Laurel,2002-03-09
+10724,KSCA -- Meridies,2002-03-15
+350,KSCA,2002-08-24
+2665,KSCA,2002-09-14
 10965,Laurel -- Middle,2002-09-14
 1236,Laurel,2002-10-12
 2645,Laurel,2002-10-12
 293,Laurel,2003-01-04
+310,KSCA,2003-02-15
 1209,Pelican,2003-02-16
+1829,KSCA,2003-02-16
 1829,Pelican -- Outlands,2019-09-14
-1829,Knights Pensioners of the Venerable Guard,2019-02-02
 1359,Pelican,2003-03-08
 882,Laurel,2003-03-29
 834,Pelican,2003-07-05
 1782,Pelican,2003-08-02
+389,KSCA,2003-08-03
 625,Laurel,2003-09-21
 549,Laurel,2004-01-03
 1094,Pelican,2004-01-03
 11829,Pelican -- Atenveldt,2004-01-03
+430,KSCA,2004-02-14
 1254,Laurel,2004-04-17
+1881,KSCA,2004-05-08
 1262,Pelican,2004-07-17
+2100,KSCA,2004-07-17
+281,KSCA,2004-08-07
 1417,Laurel,2004-09-11
 1517,Laurel -- OUTLANDS,2004-10-09
 2281,Pelican,2005-02-20
 1764,Laurel -- Outlands,2005-04-09
+340,KSCA,2005-05-14
 1771,Laurel,2005-07-23
 1970,Laurel,2005-07-23
+2690,KSCA,2005-08-07
 831,Pelican -- Outlands,2005-10-29
+831,Defense -- Outlands,2023-01-14
 1817,Pelican -- Outlands,2005-10-29
+912,KSCA -- Outlands,2005-11-12
 1842,Laurel -- Outlands,2006-01-28
 1842,Pelican -- Outlands,2012-05-12
+2545,KSCA -- Outlands,2006-03-18
 2545,Pelican -- Outlands,2018-11-10
 1774,Laurel -- Outlands,2006-07-29
+1676,KSCA -- Outlands,2006-07-30
 1676,Pelican -- Outlands,2018-01-27
 1178,Laurel -- Outlands,2006-09-09
 11296,Laurel -- West,2006-09-30
@@ -401,6 +463,8 @@ PersonID,Award,Date
 2495,Laurel -- Outlands,2006-12-16
 1606,Laurel -- Outlands,2007-02-03
 2194,Pelican -- Outlands,2007-02-03
+596,KSCA -- Outlands,2007-02-16
+1625,KSCA -- Outlands,2007-02-18
 10884,Laurel -- Atlantia,2007-03-24
 10848,Pelican -- Trimaris,2007-03-31
 768,Laurel -- Outlands,2007-04-14
@@ -408,99 +472,164 @@ PersonID,Award,Date
 2745,Laurel -- Outlands,2007-11-10
 2745,Pelican -- Outlands,2014-09-27
 2365,Pelican -- Outlands,2008-02-02
+1190,KSCA -- Outlands,2008-03-29
 10883,Laurel -- Atlantia,2008-07-12
 1945,Laurel -- Outlands,2008-09-13
 1816,Pelican -- Outlands,2009-03-28
 10849,Pelican -- Trimaris,2009-05-24
+1884,KSCA -- Outlands,2009-05-24
 11018,Pelican -- Artemisia,2009-07-18
 614,Pelican -- Outlands,2009-08-15
 1586,Pelican -- Outlands,2009-10-10
+771,KSCA -- Outlands,2010-02-12
 439,Laurel -- Outlands,2010-04-03
 1393,Laurel -- Outlands,2010-04-10
 1393,Pelican -- Outlands,2013-02-16
 2003,Pelican -- Outlands,2010-04-10
 1072,Laurel -- Outlands,2010-04-17
+1028,KSCA -- Outlands,2010-07-17
 1341,Pelican -- Outlands,2010-08-21
 224,Pelican -- Outlands,2010-09-05
+224,Defense -- Outlands,2015-10-03
 609,Laurel -- Outlands,2011-03-12
 1697,Pelican -- Outlands,2011-03-12
 1697,Laurel -- Outlands,2025-01-04
+699,KSCA -- OUTLANDS,2011-07-03
 2741,Pelican -- Outlands,2011-07-23
 393,Pelican -- Outlands,2011-10-15
 2565,Laurel -- Outlands,2011-11-05
 1736,Pelican -- Outlands,2012-03-10
+589,KSCA -- Outlands,2012-03-30
 2303,Laurel -- Outlands,2012-03-30
+10341,KSCA -- Outlands,2012-03-31
+10138,KSCA -- Outlands,2012-04-14
 2139,Laurel -- Outlands,2012-04-21
 10007,Laurel -- Outlands,2012-07-07
+10007,Defense -- Outlands,2015-05-09
+10017,KSCA -- Outlands,2012-09-01
 32,Pelican -- Outlands,2012-10-13
 1631,Pelican -- Outlands,2012-10-13
+252,KSCA -- Outlands,2012-10-20
 776,Laurel -- Outlands,2012-10-20
 1066,Laurel -- Outlands,2013-02-16
 919,Pelican -- Outlands,2013-03-09
 1660,Laurel -- Outlands,2013-03-10
 1401,Laurel -- Outlands,2013-04-13
 2026,Pelican -- Outlands,2013-04-13
+10753,KSCA -- Outlands,2013-04-20
 1409,Pelican -- Outlands,2013-05-04
+2094,KSCA -- Outlands,2013-12-22
 2736,Pelican -- Outlands,2014-02-15
 384,Laurel -- Outlands,2014-04-05
 2037,Laurel -- Outlands,2014-04-05
+2037,Defense -- Outlands,2016-12-17
 2123,Pelican -- Outlands,2014-04-12
 11914,Laurel -- Midrealm,2014-05-03
+10632,KSCA -- Outlands,2014-07-05
 10632,Pelican -- Outlands,2025-01-04
-10632,Knights Pensioners of the Venerable Guard,2024-01-06
 1913,Laurel -- Outlands,2014-07-05
+879,KSCA -- Outlands,2014-08-29
 10506,Laurel -- Outlands,2014-08-30
 1554,Pelican -- Outlands,2014-08-30
+10696,KSCA -- Outlands,2014-09-27
 10592,Laurel -- Outlands,2014-11-08
 10312,Pelican -- Pelican,2015-01-17
+10824,KSCA -- Outlands,2015-02-28
+428,KSCA -- Outlands,2015-03-14
+1558,Defense -- the Outlands,2015-06-27
 300,Laurel -- Outlands,2015-08-15
+753,Defense -- the Outlands,2015-09-04
 2422,Pelican -- Outlands,2015-09-26
+10703,KSCA -- Outlands,2015-10-03
 10703,Pelican -- Outlands,2024-07-06
+10281,Defense -- Outlands,2015-11-14
 10257,Laurel -- Outlands,2016-01-16
 10256,Pelican -- Outlands,2016-01-16
 1858,Pelican -- Outlands,2016-04-09
+10662,KSCA -- Outlands,2016-04-09
+10872,Defense --,2016-04-30
+10111,KSCA --,2016-05-14
+985,Defense -- Outlands,2016-07-23
+12,Defense -- Middle,2016-08-12
 346,Laurel -- Outlands,2016-08-20
 11898,Pelican -- Midrealm,2016-08-27
+1182,KSCA -- Outlands,2016-09-03
 10422,Pelican -- Outlands,2016-09-24
 1569,Pelican -- Outlands,2016-10-01
+10598,KSCA -- Outlands,2016-10-15
+2509,Defense -- Outlands,2016-10-15
+1482,KSCA -- Outlands,2016-10-22
 10623,Laurel -- Outlands,2016-12-17
 334,Pelican -- Outlands,2017-01-07
+2025,KSCA -- Caid,2017-01-07
+10783,KSCA -- Outlands,2017-02-25
+10772,KSCA -- Outlands,2017-02-25
 10010,Laurel -- Outlands,2017-03-11
 10169,Laurel -- Outlands,2017-04-08
+10022,Defense -- Outlands,2017-04-08
 10000,Laurel -- Outlands,2017-04-22
 577,Pelican -- Outlands,2017-04-22
+1662,Defense -- Outlands,2017-04-22
+906,Defense -- Outlands,2017-05-06
 10463,Laurel -- Outlands,2017-05-06
 10537,Laurel -- Outlands,2017-08-12
+11708,KSCA -- Atenveldt,2017-08-26
+10663,KSCA -- Outlands,2017-09-03
+10747,KSCA -- Outlands,2017-09-03
 11815,Laurel -- Midrealm,2017-12-02
+2048,KSCA -- Outlands,2018-01-06
 810,Laurel -- Outlands,2018-02-23
 1242,Laurel -- Outlands,2018-03-24
+10622,KSCA -- Outlands,2018-04-07
 2286,Pelican -- Outlands,2018-04-14
+1148,Defense -- Outlands,2018-05-05
 11682,Pelican -- Calontir,2018-06-13
 10566,Laurel -- Outlands,2019-02-23
+11261,KSCA -- Outlands,2019-02-23
 11936,Laurel -- Atenveldt,2019-02-24
+10838,Defense -- Outlands,2019-04-27
 2580,Pelican -- Outlands,2019-05-04
+11414,Defense -- Outlands,2019-07-13
+11237,KSCA -- Outlands,2019-11-09
 11415,Laurel -- Outlands,2020-02-29
+250,Defense -- Outlands,2021-10-01
 695,Pelican -- Outlands,2021-10-01
+11182,KSCA -- Outlands,2021-12-05
 11019,Laurel -- Outlands,2022-01-18
 11478,Laurel -- Outlands,2022-01-18
 10601,Laurel -- Outlands,2022-01-18
+10462,KSCA -- Outlands,2022-06-04
 11879,Pelican -- Atlantia,2022-06-26
-11879,Honorary Citizen of Windmasters' Hill,2017-05-13
 56,Pelican -- Outlands,2022-07-09
+11473,KSCA -- Outlands,2022-07-09
+11102,KSCA -- Outlands,2022-09-25
 324,Laurel -- Outlands,2023-05-27
 1528,Pelican -- Outlands,2023-05-27
+11305,KSCA -- Outlands,2023-05-27
 11290,Pelican -- Outlands,2023-06-30
 11095,Pelican -- Outlands,2023-06-30
 11078,Laurel -- Outlands,2023-07-01
 11164,Pelican -- Outlands,2023-07-01
+11816,KSCA -- Outlands,2023-12-09
+11450,KSCA -- Outlands,2023-12-09
 1205,Laurel -- Outlands,2024-05-25
+11229,Defense -- Outlands,2024-06-01
 1537,Laurel -- 0utlands,2024-06-01
 1941,Pelican -- Outlands,2024-07-05
+10185,Defense -- Outlands,2024-07-05
+11404,Defense -- Outlands,2024-07-06
+11279,KSCA -- Outlands,2024-07-06
 2432,Pelican -- Outlands,2024-10-19
 10009,Laurel -- Outlands,2024-12-07
+1281,Defense -- Outlands,2024-12-14
 10123,Pelican -- Outlands,2024-12-21
+11926,Defense -- Outlands,2025-01-04
 2357,Laurel -- Outlands,2025-01-04
+10947,Defense -- Outlands,2025-01-18
 11304,Laurel -- Outlands,2025-04-11
+10744,KSCA -- Outlands,2025-04-11
+11361,Defense -- Outlands,2025-05-25
+10292,KSCA -- Outlands,2025-07-04
 2570,Pelican -- Outlands,2025-07-04
-11838,Wreath of Chivalry,2011-05-13
-1088,Fellowship of the Boar of Tir Ysgithr - Counter-Ermine,2011-12-03
+11830,Mark -- Outlands,2025-07-05
+10978,Defense -- Outlands,2025-07-05
