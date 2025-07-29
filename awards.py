@@ -11,14 +11,16 @@ def clean_award_name(award_name, kingdoms):
     # Remove duplicate kingdom references like "Ansteorra, Ansteorra"
     for kingdom in kingdoms:
         kingdom_escaped = re.escape(kingdom)
-        # Pattern for "Kingdom -- Kingdom" or "Kingdom, Kingdom"
-        duplicate_pattern = rf'{kingdom_escaped}[,\s]*--\s*{kingdom_escaped}'
-        award_name = re.sub(duplicate_pattern, kingdom, award_name)
+        # Pattern for "Kingdom, Kingdom" and "Kingdom -- Kingdom"
+        duplicate_pattern1 = rf'{kingdom_escaped},\s*{kingdom_escaped}'
+        duplicate_pattern2 = rf'{kingdom_escaped}\s*--\s*{kingdom_escaped}'
+        award_name = re.sub(duplicate_pattern1, kingdom, award_name)
+        award_name = re.sub(duplicate_pattern2, kingdom, award_name)
     
     return award_name.strip()
 
 
-def parse_html_file(input_file, output_file="awards.csv"):
+def parse_html_file(input_file, output_file="outputs/awards.csv"):
     """Parse HTML file and extract PersonID, Award, Date data to CSV"""
     
     # Load kingdoms for duplicate removal
@@ -47,8 +49,8 @@ def parse_html_file(input_file, output_file="awards.csv"):
     records = content.split('<hr/>')
     
     for record in records:
-        # Skip records that start with <hr/><strong><a (these are headers/separators)
-        if record.strip().startswith('<strong><a'):
+        # Skip empty records
+        if not record.strip():
             continue
             
         # Extract PersonID from the record
@@ -66,10 +68,7 @@ def parse_html_file(input_file, output_file="awards.csv"):
             # Clean up the award name
             cleaned_award = clean_award_name(award_name, kingdoms)
             data.append([int(person_id), cleaned_award, date])
-    
-    # Sort by PersonID
-    data.sort(key=lambda x: x[0])
-    
+
     with open(output_file, 'w', newline='', encoding='utf-8') as f:
         writer = csv.writer(f)
         writer.writerow(['PersonID', 'Award', 'Date'])
