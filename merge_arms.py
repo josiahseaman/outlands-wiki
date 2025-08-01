@@ -9,7 +9,7 @@ def standardize_peerage(peerage_text):
         'Count': 'Royalty',
         'Countess': 'Royalty',
         'KSCA': 'Knight',
-        'Pelican': 'Pelican',  # strips out excess
+        'Pelican': 'Pelican',  # strips out excess e.g. ' -- Outlands'
         'Laurel': 'Laurel',
         'Mark': 'Mark',
         'Defense': 'Defense'
